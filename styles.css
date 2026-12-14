@@ -926,6 +926,8 @@ button {
 }
 
 .shot-card {
+  margin: 0;
+  cursor: pointer;
   flex: 0 0 auto;
   scroll-snap-align: start;
   border: 1px solid var(--border);
@@ -1548,7 +1550,31 @@ button {
 @media print {
   @page {
     size: A4 portrait;
-    margin: 13mm 14mm;
+    margin: 13mm 14mm 16mm;
+
+    @top-left {
+      content: none;
+    }
+    @top-center {
+      content: none;
+    }
+    @top-right {
+      content: none;
+    }
+    @bottom-left {
+      content: none;
+    }
+    @bottom-center {
+      content: counter(page) " / " counter(pages);
+      font-family: "JetBrains Mono", ui-monospace, monospace;
+      font-size: 9px;
+      color: #75756f;
+      vertical-align: top;
+      padding-top: 4mm;
+    }
+    @bottom-right {
+      content: none;
+    }
   }
 
   * {
@@ -1790,21 +1816,39 @@ button {
   }
 
   .gallery-strip {
-    display: flex;
-    flex-wrap: nowrap;
-    overflow: hidden;
-    gap: 8px;
+    display: grid !important;
+    grid-template-columns: repeat(4, 124px);
+    gap: 10px;
+    overflow: visible !important;
+    scroll-snap-type: none !important;
     padding-bottom: 0;
   }
 
-  /* Print up to 4 representative screenshots cleanly per app */
-  .shot-card:nth-child(n + 5) {
-    display: none;
+  /* Print 4 curated representative screenshots per app in a static grid */
+  .shot-card {
+    display: none !important;
   }
 
-  .shot-card img,
-  .shot-card.panoramic img {
-    height: 195px;
+  .shot-card.print-pick {
+    display: block !important;
+    width: 124px;
+    height: auto !important;
+    margin: 0;
+    padding: 0;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    overflow: hidden;
+    background: #ffffff;
+    box-shadow: none;
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  .shot-card.print-pick img {
+    display: block;
+    width: 100% !important;
+    height: auto !important;
+    object-fit: contain;
   }
 
   .shot-caption {

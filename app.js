@@ -10,7 +10,20 @@
   ].filter(Boolean);
 
   printButtons.forEach((btn) => {
-    btn.addEventListener("click", () => window.print());
+    btn.addEventListener("click", async () => {
+      const imgs = Array.from(document.querySelectorAll("img"));
+      await Promise.all(
+        imgs.map((img) =>
+          img.complete
+            ? Promise.resolve()
+            : new Promise((resolve) => {
+                img.addEventListener("load", resolve, { once: true });
+                img.addEventListener("error", resolve, { once: true });
+              })
+        )
+      );
+      window.print();
+    });
   });
 
   /* ------------------------------------------------------------------------
@@ -147,6 +160,12 @@
   document.querySelectorAll(".shot-card[data-lightbox-group]").forEach((card) => {
     card.addEventListener("click", () => {
       openLightbox(card.dataset.lightboxGroup, card);
+    });
+    card.addEventListener("keydown", (e) => {
+      if (e.key === "Enter" || e.key === " ") {
+        e.preventDefault();
+        openLightbox(card.dataset.lightboxGroup, card);
+      }
     });
   });
 
