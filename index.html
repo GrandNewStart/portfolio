@@ -38,42 +38,13 @@
           <ul class="nav-links">
             <li><a href="#profile">기본 정보</a></li>
             <li><a href="#experience">경력</a></li>
+            <li><a href="#publications">논문</a></li>
             <li><a href="#projects">프로젝트</a></li>
           </ul>
         </nav>
 
         <div class="nav-actions">
-          <a
-            class="btn btn-sm"
-            href="https://github.com/GrandNewStart"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-              <path
-                d="M12 2C6.48 2 2 6.58 2 12.26c0 4.54 2.87 8.39 6.84 9.75.5.09.68-.22.68-.49 0-.24-.01-.88-.01-1.73-2.78.62-3.37-1.38-3.37-1.38-.45-1.18-1.11-1.5-1.11-1.5-.91-.64.07-.63.07-.63 1 .07 1.53 1.05 1.53 1.05.9 1.57 2.36 1.12 2.94.86.09-.67.35-1.12.64-1.38-2.22-.26-4.56-1.14-4.56-5.08 0-1.12.39-2.04 1.03-2.76-.1-.26-.45-1.31.1-2.73 0 0 .84-.28 2.75 1.05A9.3 9.3 0 0 1 12 6.84c.85 0 1.71.12 2.51.35 1.91-1.33 2.75-1.05 2.75-1.05.55 1.42.2 2.47.1 2.73.64.72 1.03 1.64 1.03 2.76 0 3.95-2.34 4.82-4.57 5.07.36.32.68.94.68 1.9 0 1.37-.01 2.48-.01 2.82 0 .27.18.59.69.49A10.26 10.26 0 0 0 22 12.26C22 6.58 17.52 2 12 2Z"
-              />
-            </svg>
-            <span>GitHub</span>
-          </a>
-          <button class="btn btn-primary btn-sm" type="button" id="printBtn">
-            <svg
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              stroke-width="2"
-              stroke-linecap="round"
-              stroke-linejoin="round"
-              aria-hidden="true"
-            >
-              <path d="M6 9V2h12v7" />
-              <path
-                d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"
-              />
-              <rect x="6" y="14" width="12" height="8" />
-            </svg>
-            <span>PDF 저장</span>
-          </button>
+          <span class="nav-print-hint mono">⌘P / PDF 인쇄</span>
         </div>
       </div>
     </header>
@@ -103,21 +74,8 @@
               <div class="profile-contact-item">
                 <dt>이메일</dt>
                 <dd>
-                  <button
-                    class="inline-copy-btn mono"
-                    type="button"
-                    id="copyEmailBtn"
-                    data-email="hbjw123@gmail.com"
-                    title="클릭하여 이메일 복사"
-                  >
-                    hbjw123@gmail.com
-                  </button>
-                  <span
-                    class="copy-toast"
-                    id="copyToast"
-                    role="status"
-                    aria-live="polite"
-                    >복사됨</span
+                  <a class="inline-link mono" href="mailto:hbjw123@gmail.com"
+                    >hbjw123@gmail.com</a
                   >
                 </dd>
               </div>
@@ -129,7 +87,7 @@
                     href="https://github.com/GrandNewStart"
                     target="_blank"
                     rel="noopener noreferrer"
-                    >github.com/GrandNewStart ↗</a
+                    >https://github.com/GrandNewStart</a
                   >
                 </dd>
               </div>
@@ -137,7 +95,7 @@
           </div>
 
           <p class="profile-intro">
-            한줄소개: 금까지 쌓아온 암호학 지식과 실무 경험을 바탕으로 에이전트
+            한줄소개: 지금까지 쌓아온 암호학 지식과 실무 경험을 바탕으로 에이전트
             엔지니어로 성장하고자 합니다.
           </p>
 
@@ -151,13 +109,6 @@
                   <div>
                     <div class="edu-school">서강대학교 대학원</div>
                     <div class="edu-major">인공지능학 박사 과정</div>
-                    <a
-                      class="edu-paper-link"
-                      href="https://bluelemonade.co.kr/papers/viewer.html?file=dynamic-vc-chaining-icow3-2026.pdf"
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      >학술대회 논문 1 · Dynamic VC Chaining (ICOW3 2026) ↗</a
-                    >
                   </div>
                 </li>
                 <li class="edu-item">
@@ -165,14 +116,6 @@
                   <div>
                     <div class="edu-school">서강대학교 대학원</div>
                     <div class="edu-major">컴퓨터공학 석사</div>
-                    <a
-                      class="edu-paper-link"
-                      href="https://bluelemonade.co.kr/papers/viewer.html?file=master-thesis.pdf"
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      >석사 학위 논문 · 수치형 의료 데이터 영지식 증명 검색
-                      시스템 ↗</a
-                    >
                   </div>
                 </li>
                 <li class="edu-item">
@@ -205,6 +148,9 @@
                   </div>
                   <div class="lang-score">107 <span>/ 120</span></div>
                 </div>
+                <p class="lang-note">
+                  비즈니스 상황 및 일상적 회화에서 문제 없는 수준
+                </p>
               </div>
 
               <div class="panel-card">
@@ -408,6 +354,177 @@
       </section>
 
       <!-- ====================================================================
+         Page 3: 논문 및 진행 중인 연구 (Publications & Ongoing Research)
+         ==================================================================== -->
+      <section class="section publications-section" id="publications">
+        <div class="container">
+          <div class="section-header">
+            <div>
+              <span class="section-kicker">Publications &amp; Research</span>
+              <h2 class="section-title">논문</h2>
+            </div>
+          </div>
+
+          <div class="papers-list">
+            <!-- Paper 1: ICOW3 2026 -->
+            <article class="paper-card">
+              <div class="paper-top">
+                <div>
+                  <div class="paper-badges">
+                    <span class="tag tag-accent">국제 학술대회 논문</span>
+                    <span class="paper-meta mono">ICOW3 2026 · 2026.11.26</span>
+                  </div>
+                  <h3 class="paper-title">
+                    Dynamic VC Chaining Protocol via On-Chain Credential
+                    Dependency Graph
+                  </h3>
+                </div>
+              </div>
+              <p class="paper-summary">
+                여러 선행 자격이 얽힌 복합 신원 증명이 필요할 때 사용자가 다수의
+                발급기관을 수동으로 거쳐야 하는 기존 자기주권신원(DID/VC)의
+                마찰과, 자율 AI 에이전트 환경에서의 실행 제약을 해결하기 위해
+                <strong
+                  >온체인 자격 의존성 그래프 기반 동적 VC 연쇄 발급
+                  프로토콜</strong
+                >을 제안했습니다. EVM 스마트 컨트랙트(<code
+                  >CredentialGraph.sol</code
+                >, <code>DIDRegistry.sol</code>)에 선행 의존성 규칙(AND/OR
+                조건·비용 가중치)과 키 라이프사이클을 기록하고, 클라이언트
+                오프체인 후방 연쇄 솔버(Backward-Chaining Solver)가 비용 최적
+                경로를 계산한 뒤 단 한 번의 위임 서명(<code
+                  >VCChainIssuePlan</code
+                >)으로 다단계 발급을 자동 실행합니다. 실험 결과 무료 View Call을
+                통해 클라이언트 조회 <strong>가스비 0</strong>을 달성했고,
+                <strong>10,000개 노드 규모 그래프에서 평균 60.8ms</strong> 내
+                경로를 도출했으며,
+                <strong>3단계 연쇄 발급 파이프라인을 1.59ms</strong>(코어 E2E
+                기준) 만에 완료했습니다.
+              </p>
+              <div class="tag-row">
+                <span class="tag">DID / W3C VC 2.0</span>
+                <span class="tag">On-Chain Dependency Graph</span>
+                <span class="tag">Backward-Chaining Solver</span>
+                <span class="tag">Zero-Gas Discovery</span>
+                <span class="tag">Single-Delegation</span>
+              </div>
+              <dl class="ref-links" aria-label="논문 원문 링크">
+                <div class="ref-link-row">
+                  <dt>원문 PDF</dt>
+                  <dd>
+                    <a
+                      href="https://bluelemonade.co.kr/papers/viewer.html?file=dynamic-vc-chaining-icow3-2026.pdf"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      >https://bluelemonade.co.kr/papers/viewer.html?file=dynamic-vc-chaining-icow3-2026.pdf</a
+                    >
+                  </dd>
+                </div>
+              </dl>
+            </article>
+
+            <!-- Paper 2: Master's Thesis -->
+            <article class="paper-card">
+              <div class="paper-top">
+                <div>
+                  <div class="paper-badges">
+                    <span class="tag tag-teal">석사 학위논문</span>
+                    <span class="paper-meta mono">2026.06</span>
+                  </div>
+                  <h3 class="paper-title">
+                    영지식 증명 기반, 프라이버시를 보존하는 수치형 의료 데이터에
+                    대한 증명 검색 시스템
+                  </h3>
+                  <p class="paper-subtitle mono">
+                    Privacy-Preserving Proof Search System for Numerical Medical
+                    Data based on ZKP
+                  </p>
+                </div>
+              </div>
+              <p class="paper-summary">
+                민감한 수치형 의료 데이터의 원문을 제3자 서버에 일절 저장하지
+                않으면서도, 데이터 수요자가 원하는 범위 조건에 부합하는 데이터의
+                존재 여부를 효율적으로 검색할 수 있는
+                <strong>zk-SNARK(Groth16) 기반 증명 검색 시스템</strong>을
+                설계했습니다. WHO 임상 참고치 등 사전 정의된 범위에 대해 데이터
+                발급 시점에 범위 증명(ZKRP)을 미리 생성해 검색 시 실시간 회로
+                연산 병목을 없앴고, EdDSA(Baby Jubjub)·MiMC 해시·머클 증명으로
+                발급기관의 익명성을 보장했습니다. 또한 복합 조건 다중 쿼리에서
+                반환된 증명들이 동일 소유자의 데이터임을
+                <strong>단일 그룹 커밋과 실시간 소유권 증명</strong>으로
+                입증했습니다. 100만 건·30개 검진 항목 벤치마크(Go,
+                <code>gnark</code>)에서 실시간 증명 베이스라인 대비
+                <strong>7~8배 빠른 응답 속도(평균 315ms)</strong>와 고정 증명
+                크기(<strong>164 Bytes</strong>)를 검증했습니다.
+              </p>
+              <div class="tag-row">
+                <span class="tag">zk-SNARK (Groth16)</span>
+                <span class="tag">Zero-Knowledge Range Proof</span>
+                <span class="tag">Merkle Proof</span>
+                <span class="tag">EdDSA / MiMC</span>
+                <span class="tag">Medical Data Privacy</span>
+              </div>
+              <dl class="ref-links" aria-label="논문 원문 링크">
+                <div class="ref-link-row">
+                  <dt>원문 PDF</dt>
+                  <dd>
+                    <a
+                      href="https://bluelemonade.co.kr/papers/viewer.html?file=master-thesis.pdf"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      >https://bluelemonade.co.kr/papers/viewer.html?file=master-thesis.pdf</a
+                    >
+                  </dd>
+                </div>
+              </dl>
+            </article>
+
+            <!-- Ongoing Research: Agentic Access Control for Physical AI -->
+            <article class="paper-card paper-ongoing">
+              <div class="paper-top">
+                <div>
+                  <div class="paper-badges">
+                    <span class="tag tag-amber">진행 중인 연구</span>
+                  </div>
+                  <h3 class="paper-title">
+                    피지컬 AI 환경을 위한 에이전틱 동적 접근 통제 시스템
+                  </h3>
+                  <p class="paper-subtitle mono">
+                    Architecture of an Access Control Agent for Physical AI
+                    Systems
+                  </p>
+                </div>
+              </div>
+              <p class="paper-summary">
+                RBAC, ABAC, PBAC, ReBAC, RAdAC 등 기존 정적·규칙 기반 접근 통제
+                모델은 멀티모달 센서 스트림과 물리 상태가 실시간으로 변하는
+                피지컬 AI(산업용 로봇·협동로봇 등) 환경의 맥락을 해석하지
+                못하며, 단순 허용/거부(Allow/Deny) 이진 판정은 작업 중단이나
+                물리적 충돌 위험을 야기합니다. 이를 극복하기 위해
+                <strong>결정론적 심볼릭 모듈</strong>(VC/DID 크리덴셜 검증,
+                12-Class 작업 토폴로지·ReBAC 위임 체인 필터, 자원 상태 점검)과
+                <strong>에이전틱 신경망 추론 루프</strong>(실시간 센서·비전
+                텔레메트리, 운동학·ISO 10218/15066 안전 검증 도구, 정책 RAG,
+                신뢰도 산출)를 결합한 동적 접근 통제 시스템을 설계하고 있습니다.
+                특히 의도가 정당하나 안전 경계를 초과하는 요청을 즉시 차단하지
+                않고 속도·토크 감쇄, 경로 우회, 자원 재할당 등으로 안전 범위
+                내로 조정하는
+                <strong>3-Way 판정(Accept · Reject · Recalibrate)</strong>
+                구조를 연구 중입니다.
+              </p>
+              <div class="tag-row">
+                <span class="tag tag-amber">Physical AI Security</span>
+                <span class="tag">Agentic Access Control</span>
+                <span class="tag">Neuro-Symbolic</span>
+                <span class="tag">ReBAC / ABAC / RAdAC</span>
+                <span class="tag">3-Way Recalibration</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ====================================================================
          Projects (01 - 06)
          ==================================================================== -->
       <section class="section" id="projects">
@@ -417,1702 +534,10 @@
               <span class="section-kicker">Projects · 01 — 06</span>
               <h2 class="section-title">프로젝트</h2>
             </div>
-
-            <div
-              class="filter-tabs"
-              role="tablist"
-              aria-label="프로젝트 카테고리 필터"
-            >
-              <button
-                class="filter-tab active"
-                type="button"
-                data-filter="all"
-                role="tab"
-                aria-selected="true"
-              >
-                전체 <span class="filter-count">6</span>
-              </button>
-              <button
-                class="filter-tab"
-                type="button"
-                data-filter="agent"
-                role="tab"
-                aria-selected="false"
-              >
-                AI Agent <span class="filter-count">2</span>
-              </button>
-              <button
-                class="filter-tab"
-                type="button"
-                data-filter="security"
-                role="tab"
-                aria-selected="false"
-              >
-                보안 · 암호학 <span class="filter-count">1</span>
-              </button>
-              <button
-                class="filter-tab"
-                type="button"
-                data-filter="mobile"
-                role="tab"
-                aria-selected="false"
-              >
-                모바일 · 풀스택 <span class="filter-count">3</span>
-              </button>
-            </div>
           </div>
 
-          <div class="projects-list">
-            <!-- ==============================================================
-               PROJECT 01: Project Vault
-               ============================================================== -->
-            <article class="project-card" data-category="security">
-              <div class="project-top">
-                <div class="project-identity">
-                  <img
-                    class="project-icon"
-                    src="vault/app_icon.png"
-                    alt="Project Vault 앱 아이콘"
-                  />
-                  <div>
-                    <div class="project-title-row">
-                      <span class="project-index">01</span>
-                      <h3 class="project-name">Project Vault</h3>
-                      <span class="tag tag-teal">보안 · 암호학</span>
-                    </div>
-                    <div class="project-meta">
-                      <span class="mono">2025.09 – 현재</span>
-                      <span class="dot-sep">·</span>
-                      <span>iOS</span>
-                      <span class="dot-sep">·</span>
-                      <span class="mono">SwiftUI · Go · SQLite</span>
-                    </div>
-                  </div>
-                </div>
-
-                <div class="project-links">
-                  <a
-                    class="project-link"
-                    href="https://apps.apple.com/kr/app/vault-your-digital-safehouse/id6752532959"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    >App Store ↗</a
-                  >
-                  <a
-                    class="project-link"
-                    href="https://github.com/GrandNewStart/vault-web"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    >GitHub (Web) ↗</a
-                  >
-                </div>
-              </div>
-
-              <div class="project-body">
-                <div>
-                  <p class="project-lead">
-                    표준 타원곡선 암호화와 독자적인 암호화 패키지
-                    포맷(‘Treasure’)으로 민감 데이터를 로컬에 보관하고, 개인정보
-                    수집 없이 안전하게 전송하는 iOS 디지털 금고.
-                  </p>
-                  <p class="project-story">
-                    실무와 대학원에서 익힌 디지털 암호학의 원리를 일반 사용자도
-                    직관적으로 쓸 수 있는 제품으로 풀어낸 대표 포트폴리오
-                    앱입니다. 10MB 이하의 텍스트·이미지 파일을 독자적인 Treasure
-                    패키지로 암호화해 저장하며, 파일 열람·내보내기·키 변경 이력
-                    추적(Audit Log)과 원터치 전체 폐기(Self-Destruct)까지
-                    제공합니다.
-                  </p>
-                  <div class="project-callout">
-                    <strong>향후 확장 방향 · Agent Security Layer:</strong>
-                    외부 앱과 연동 가능한 REST API 및
-                    <strong>MCP(Model Context Protocol) 서버</strong>를 구축해,
-                    AI 에이전트가 사용자의 민감 데이터에 안전하고 통제된
-                    방식으로 접근할 수 있는 개인 금고로 발전시킬 계획입니다.
-                  </div>
-                </div>
-
-                <div class="project-highlights-box">
-                  <h4 class="highlights-heading">핵심 설계 및 구현</h4>
-                  <ul class="highlights-list">
-                    <li>
-                      <strong>이중 계층 암호화:</strong> 사용자
-                      마스터키(비대칭키)와 파일별 대칭키(AES-GCM-256)를 결합해
-                      단일 파일 또는 전체 파일의
-                      <strong>원클릭 키 로테이션</strong> 구현
-                    </li>
-                    <li>
-                      <strong>ECIES 기반 안전 전송:</strong> ECDH 키교환과 ECDSA
-                      서명으로 온/오프라인 종단간 암호화 전송 지원
-                    </li>
-                    <li>
-                      <strong>Zero-PII 중계 서버 (Go/SQLite):</strong>
-                      공개키만으로 사용자를 식별하고 암호문만 중계하며 수령 즉시
-                      삭제해 서버 탈취 시에도 무해하도록 설계
-                    </li>
-                    <li>
-                      <strong>직관적 보안 UX:</strong> 암호학 지식이 없어도 QR
-                      기반 공개키 교환, 라이트/다크 모드, 이벤트 감사 로그를
-                      손쉽게 활용
-                    </li>
-                  </ul>
-                  <div class="tag-row">
-                    <span class="tag">AES-GCM-256</span>
-                    <span class="tag">ECDH</span>
-                    <span class="tag">ECDSA</span>
-                    <span class="tag">ECIES</span>
-                    <span class="tag">Zero-PII</span>
-                    <span class="tag">MCP Roadmap</span>
-                  </div>
-                </div>
-              </div>
-
-              <div class="gallery-wrapper" data-gallery="vault">
-                <div class="gallery-header">
-                  <div class="gallery-label">
-                    <span>App Showcase · 4 Views</span>
-                    <span class="gallery-hint"
-                      >이미지를 클릭하면 크게 볼 수 있습니다</span
-                    >
-                  </div>
-                  <div class="gallery-controls">
-                    <button
-                      class="gallery-nav-btn"
-                      type="button"
-                      data-dir="-1"
-                      aria-label="이전 스크린샷"
-                    >
-                      ‹
-                    </button>
-                    <button
-                      class="gallery-nav-btn"
-                      type="button"
-                      data-dir="1"
-                      aria-label="다음 스크린샷"
-                    >
-                      ›
-                    </button>
-                  </div>
-                </div>
-                <div class="gallery-strip">
-                  <figure
-                    class="shot-card print-pick"
-                    role="button"
-                    tabindex="0"
-                    data-lightbox-group="vault"
-                    data-src="vault/screenshot_1.PNG"
-                    data-caption="Welcome to your VAULT — 금고 메인 및 VAULT · INBOX 진입 화면"
-                  >
-                    <img
-                      src="vault/screenshot_1.PNG"
-                      alt="Project Vault 메인 홈 화면"
-                    />
-                    <figcaption class="shot-caption">VAULT 메인 홈</figcaption>
-                  </figure>
-                  <figure
-                    class="shot-card print-pick"
-                    role="button"
-                    tabindex="0"
-                    data-lightbox-group="vault"
-                    data-src="vault/screenshot_2.PNG"
-                    data-caption="암호화된 Treasure 파일 보관함 목록"
-                  >
-                    <img
-                      src="vault/screenshot_2.PNG"
-                      alt="Project Vault 암호화 파일 보관함"
-                    />
-                    <figcaption class="shot-caption">
-                      암호화 파일 보관함
-                    </figcaption>
-                  </figure>
-                  <figure
-                    class="shot-card print-pick"
-                    role="button"
-                    tabindex="0"
-                    data-lightbox-group="vault"
-                    data-src="vault/screenshot_3.PNG"
-                    data-caption="개별 Treasure 파일 정보 및 슬라이드 잠금 해제 화면"
-                  >
-                    <img
-                      src="vault/screenshot_3.PNG"
-                      alt="Project Vault Treasure 잠금 해제 화면"
-                    />
-                    <figcaption class="shot-caption">
-                      Treasure 잠금 해제
-                    </figcaption>
-                  </figure>
-                  <figure
-                    class="shot-card print-pick"
-                    role="button"
-                    tabindex="0"
-                    data-lightbox-group="vault"
-                    data-src="vault/screenshot_4.PNG"
-                    data-caption="복호화된 이미지 열람 및 원터치 재잠금 화면"
-                  >
-                    <img
-                      src="vault/screenshot_4.PNG"
-                      alt="Project Vault 복호화 이미지 열람 화면"
-                    />
-                    <figcaption class="shot-caption">
-                      복호화 열람 &amp; 즉시 잠금
-                    </figcaption>
-                  </figure>
-                </div>
-              </div>
-            </article>
-
-            <!-- ==============================================================
-               PROJECT 02: KRiders
-               ============================================================== -->
-            <article class="project-card" data-category="mobile">
-              <div class="project-top">
-                <div class="project-identity">
-                  <img
-                    class="project-icon"
-                    src="kriders/app_icon.png"
-                    alt="KRiders 앱 아이콘"
-                  />
-                  <div>
-                    <div class="project-title-row">
-                      <span class="project-index">02</span>
-                      <h3 class="project-name">KRiders</h3>
-                      <span class="tag tag-amber">모바일 · 풀스택</span>
-                    </div>
-                    <div class="project-meta">
-                      <span class="mono">2026.07 – 2026.10 (운영 중)</span>
-                      <span class="dot-sep">·</span>
-                      <span>Android, iOS, Web, Server</span>
-                      <span class="dot-sep">·</span>
-                      <span class="mono"
-                        >Jetpack Compose · SwiftUI · Go · PostgreSQL</span
-                      >
-                    </div>
-                  </div>
-                </div>
-
-                <div class="project-links">
-                  <a
-                    class="project-link"
-                    href="https://play.google.com/store/apps/details?id=dev.bluelemonade.kriders"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    >Google Play ↗</a
-                  >
-                  <a
-                    class="project-link"
-                    href="https://apps.apple.com/us/app/kriders-conquer-korea/id6796625164"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    >App Store ↗</a
-                  >
-                </div>
-              </div>
-
-              <div class="project-body">
-                <div>
-                  <p class="project-lead">
-                    한국을 여행하는 외국인 모터사이클 라이더들을 위한 올인원
-                    소셜 커뮤니티 및 지도·내비게이션 풀스택 플랫폼.
-                  </p>
-                  <p class="project-story">
-                    2026년 한국관광공사 관광데이터 활용 공모전 출품작으로
-                    시작해, 서버·Android·iOS·웹까지 모든 계층을 1인으로 설계하고
-                    라이브 배포한 첫 풀스택 서비스입니다. 구글맵 사용이 제약되는
-                    한국 환경에서 외국인 라이더가 별도의 국산 지도 앱 없이
-                    라이딩 정보 공유, 그룹 결성, 이벤트 호스팅, 채팅과
-                    길찾기까지 한 번에 해결할 수 있도록 구성했습니다.
-                  </p>
-                  <div class="project-callout">
-                    <strong
-                      >다음 실험 · 자율 운영 &amp; 자가 개선 파이프라인:</strong
-                    >
-                    로컬 AI 에이전트가 서비스를 상시 모니터링해 약관 위반
-                    사용자를 자율 제재하고, 로그에서 버그와 개선점을 추려 코딩
-                    에이전트(Claude Code 등)에 전달해 디버깅·구현·배포까지
-                    자동화하는 자율 운영(Autonomous Ops) 테스트베드로 발전시키고
-                    있습니다.
-                  </div>
-                </div>
-
-                <div class="project-highlights-box">
-                  <h4 class="highlights-heading">핵심 설계 및 구현</h4>
-                  <ul class="highlights-list">
-                    <li>
-                      <strong>네이티브 듀얼 클라이언트 + Go 백엔드:</strong>
-                      Android(Jetpack Compose), iOS(SwiftUI), Go + PostgreSQL
-                      서버를 모두 직접 설계·구현
-                    </li>
-                    <li>
-                      <strong>인앱 지도 &amp; 내비게이션 통합:</strong>
-                      카카오맵·카카오내비 연동을 통해 외국인 라이더의 국내 경로
-                      탐색 장벽 해소
-                    </li>
-                    <li>
-                      <strong>소셜 커뮤니티 기능 전반:</strong>
-                      피드(사진·글·해시태그), 그룹 생성, 라이딩 이벤트 호스팅 및
-                      참가자 관리, 실시간 그룹 채팅 지원
-                    </li>
-                    <li>
-                      <strong>라이브 운영 테스트베드:</strong> 공모전 종료
-                      이후에도 애착을 갖고 지속 운영하며 자율 AI 운영 파이프라인
-                      실험 진행 중
-                    </li>
-                  </ul>
-                  <div class="tag-row">
-                    <span class="tag">Jetpack Compose</span>
-                    <span class="tag">SwiftUI</span>
-                    <span class="tag">Go</span>
-                    <span class="tag">PostgreSQL</span>
-                    <span class="tag">Kakao Map/Navi</span>
-                    <span class="tag">Autonomous Ops</span>
-                  </div>
-                </div>
-              </div>
-
-              <div class="gallery-wrapper" data-gallery="kriders">
-                <div class="gallery-header">
-                  <div class="gallery-label">
-                    <span>App Showcase · 4 Views</span>
-                    <span class="gallery-hint"
-                      >이미지를 클릭하면 크게 볼 수 있습니다</span
-                    >
-                  </div>
-                  <div class="gallery-controls">
-                    <button
-                      class="gallery-nav-btn"
-                      type="button"
-                      data-dir="-1"
-                      aria-label="이전 스크린샷"
-                    >
-                      ‹
-                    </button>
-                    <button
-                      class="gallery-nav-btn"
-                      type="button"
-                      data-dir="1"
-                      aria-label="다음 스크린샷"
-                    >
-                      ›
-                    </button>
-                  </div>
-                </div>
-                <div class="gallery-strip">
-                  <figure
-                    class="shot-card print-pick"
-                    role="button"
-                    tabindex="0"
-                    data-lightbox-group="kriders"
-                    data-src="kriders/screenshot_1.PNG"
-                    data-caption="한국을 여행하는 라이더들의 소셜 피드 및 해시태그·번역 기능"
-                  >
-                    <img
-                      src="kriders/screenshot_1.PNG"
-                      alt="KRiders 라이더 소셜 피드"
-                    />
-                    <figcaption class="shot-caption">
-                      라이더 소셜 피드
-                    </figcaption>
-                  </figure>
-                  <figure
-                    class="shot-card print-pick"
-                    role="button"
-                    tabindex="0"
-                    data-lightbox-group="kriders"
-                    data-src="kriders/screenshot_2.PNG"
-                    data-caption="라이딩 그룹 생성·멤버 관리 및 실시간 그룹 채팅"
-                  >
-                    <img
-                      src="kriders/screenshot_2.PNG"
-                      alt="KRiders 그룹 및 채팅 화면"
-                    />
-                    <figcaption class="shot-caption">
-                      그룹 &amp; 실시간 채팅
-                    </figcaption>
-                  </figure>
-                  <figure
-                    class="shot-card print-pick"
-                    role="button"
-                    tabindex="0"
-                    data-lightbox-group="kriders"
-                    data-src="kriders/screenshot_3.PNG"
-                    data-caption="카카오맵·카카오내비 기반 인앱 경로 탐색 및 내비게이션"
-                  >
-                    <img
-                      src="kriders/screenshot_3.PNG"
-                      alt="KRiders 인앱 지도 및 내비게이션"
-                    />
-                    <figcaption class="shot-caption">
-                      인앱 지도 &amp; 내비게이션
-                    </figcaption>
-                  </figure>
-                  <figure
-                    class="shot-card print-pick"
-                    role="button"
-                    tabindex="0"
-                    data-lightbox-group="kriders"
-                    data-src="kriders/screenshot_4.PNG"
-                    data-caption="라이딩 이벤트 호스팅 상세 정보 및 참가자 관리 화면"
-                  >
-                    <img
-                      src="kriders/screenshot_4.PNG"
-                      alt="KRiders 라이딩 이벤트 상세 화면"
-                    />
-                    <figcaption class="shot-caption">
-                      이벤트 호스팅 &amp; 참가자 관리
-                    </figcaption>
-                  </figure>
-                </div>
-              </div>
-            </article>
-
-            <!-- ==============================================================
-               PROJECT 03: Figure Factory
-               ============================================================== -->
-            <article class="project-card" data-category="agent">
-              <div class="project-top">
-                <div class="project-identity">
-                  <img
-                    class="project-icon"
-                    src="figure_factory/logo.png"
-                    alt="Figure Factory 로고"
-                  />
-                  <div>
-                    <div class="project-title-row">
-                      <span class="project-index">03</span>
-                      <h3 class="project-name">Figure Factory</h3>
-                      <span class="tag tag-accent">AI Agent · 생성형 AI</span>
-                    </div>
-                    <div class="project-meta">
-                      <span class="mono">2026.11 – 현재</span>
-                      <span class="dot-sep">·</span>
-                      <span>개인 프로젝트</span>
-                      <span class="dot-sep">·</span>
-                      <span class="mono"
-                        >Agentic Image Generation · Local 16GB VRAM</span
-                      >
-                    </div>
-                  </div>
-                </div>
-
-                <div class="project-links">
-                  <a
-                    class="project-link"
-                    href="https://github.com/GrandNewStart/figure_factory"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    >GitHub ↗</a
-                  >
-                </div>
-              </div>
-
-              <div class="project-body">
-                <div>
-                  <p class="project-lead">
-                    오픈소스 이미지 모델의 ‘무기억성(Statelessness)’ 한계를
-                    에이전틱 워크플로로 극복하여, 로컬 16GB VRAM 환경에서 캐릭터
-                    일관성을 유지하며 다양한 포즈를 생성하는 이미지 에이전트.
-                  </p>
-                  <p class="project-story">
-                    ICASSP 오디오 편집 에이전트 경험에 자극받아 시작한 개인
-                    연구·개발 프로젝트입니다. 최신 오픈소스 이미지 모델은 단일
-                    프롬프트 품질은 뛰어나지만 기억 능력이 없어, 동일 캐릭터의
-                    일관된 정체성을 지키며 여러 포즈를 생성하기 어렵습니다.
-                    Figure Factory는 어떤 모델과 프롬프트를 조합하더라도 한 번
-                    정의된 캐릭터 특성을 보존하는 에이전틱 생성 파이프라인을
-                    구현합니다.
-                  </p>
-                  <div class="project-callout">
-                    <strong>로드맵 · 웹툰 생성 에이전트:</strong>
-                    제한된 로컬 GPU(16GB VRAM) 환경에서의 안정적 메모리
-                    오케스트레이션 노하우를 축적하고 있으며, 추후 장면 연출·컷
-                    구성까지 확장해
-                    <strong>웹툰을 생성할 수 있는 에이전틱 툴</strong>로
-                    고도화할 계획입니다.
-                  </div>
-                </div>
-
-                <div class="project-highlights-box">
-                  <h4 class="highlights-heading">핵심 설계 및 도전 과제</h4>
-                  <ul class="highlights-list">
-                    <li>
-                      <strong>캐릭터 정체성 보존 워크플로:</strong> 모델 자체의
-                      기억 부재를 보완해 캐릭터의 외형·특성을 지속 참조하는 상태
-                      유지형 에이전트 파이프라인 구성
-                    </li>
-                    <li>
-                      <strong>모델·프롬프트 독립적 일관성:</strong> 다양한
-                      오픈소스 이미지 모델과 자연어 포즈 지시에도 일관된 캐릭터
-                      출력을 유지하도록 추상화
-                    </li>
-                    <li>
-                      <strong>16GB 로컬 VRAM 최적화:</strong> 고가 클라우드
-                      GPU에 의존하지 않고 16GB VRAM 단일 로컬 환경에서 안정
-                      구동되도록 모델 적재·해제 및 메모리 관리 설계
-                    </li>
-                  </ul>
-                  <div class="tag-row">
-                    <span class="tag tag-accent">Character Consistency</span>
-                    <span class="tag">Agentic Workflow</span>
-                    <span class="tag">Open-Source Diffusion</span>
-                    <span class="tag">16GB VRAM Optimization</span>
-                  </div>
-                </div>
-              </div>
-
-              <!-- Bespoke Editorial Architecture Diagram -->
-              <div class="diagram-frame">
-                <div class="gallery-header">
-                  <div class="gallery-label">
-                    <span>Agentic Architecture Overview</span>
-                  </div>
-                </div>
-                <div class="diagram-canvas">
-                  <svg
-                    viewBox="0 0 880 185"
-                    fill="none"
-                    xmlns="http://www.w3.org/2000/svg"
-                    role="img"
-                    aria-label="Figure Factory 캐릭터 일관성 이미지 생성 에이전트 파이프라인"
-                  >
-                    <defs>
-                      <marker
-                        id="arrowBlue1"
-                        viewBox="0 0 10 10"
-                        refX="8"
-                        refY="5"
-                        markerWidth="6"
-                        markerHeight="6"
-                        orient="auto-start-reverse"
-                      >
-                        <path d="M 0 1 L 10 5 L 0 9 z" fill="#1d4ed8" />
-                      </marker>
-                    </defs>
-                    <!-- Step 1 -->
-                    <rect
-                      x="12"
-                      y="26"
-                      width="176"
-                      height="128"
-                      rx="12"
-                      fill="#ffffff"
-                      stroke="#e6e5e0"
-                      stroke-width="1.5"
-                    />
-                    <text
-                      x="28"
-                      y="52"
-                      fill="#1d4ed8"
-                      font-family="JetBrains Mono, monospace"
-                      font-size="10.5"
-                      font-weight="700"
-                    >
-                      01 · INPUT
-                    </text>
-                    <text
-                      x="28"
-                      y="76"
-                      fill="#141413"
-                      font-family="Pretendard, sans-serif"
-                      font-size="14"
-                      font-weight="700"
-                    >
-                      자연어 포즈 지시
-                    </text>
-                    <text
-                      x="28"
-                      y="98"
-                      fill="#4a4a46"
-                      font-family="Pretendard, sans-serif"
-                      font-size="11.5"
-                    >
-                      캐릭터 시드 정의 &amp;
-                    </text>
-                    <text
-                      x="28"
-                      y="115"
-                      fill="#4a4a46"
-                      font-family="Pretendard, sans-serif"
-                      font-size="11.5"
-                    >
-                      원하는 포즈·표정 입력
-                    </text>
-                    <rect
-                      x="28"
-                      y="128"
-                      width="120"
-                      height="16"
-                      rx="4"
-                      fill="#f4f4f1"
-                    />
-                    <text
-                      x="34"
-                      y="139"
-                      fill="#75756f"
-                      font-family="JetBrains Mono, monospace"
-                      font-size="9.5"
-                    >
-                      Natural Language
-                    </text>
-
-                    <line
-                      x1="188"
-                      y1="90"
-                      x2="226"
-                      y2="90"
-                      stroke="#1d4ed8"
-                      stroke-width="1.6"
-                      marker-end="url(#arrowBlue1)"
-                    />
-
-                    <!-- Step 2 -->
-                    <rect
-                      x="234"
-                      y="18"
-                      width="214"
-                      height="144"
-                      rx="12"
-                      fill="#eff6ff"
-                      stroke="#bfdbfe"
-                      stroke-width="1.5"
-                    />
-                    <text
-                      x="250"
-                      y="44"
-                      fill="#1d4ed8"
-                      font-family="JetBrains Mono, monospace"
-                      font-size="10.5"
-                      font-weight="700"
-                    >
-                      02 · AGENTIC WORKFLOW
-                    </text>
-                    <text
-                      x="250"
-                      y="68"
-                      fill="#141413"
-                      font-family="Pretendard, sans-serif"
-                      font-size="14"
-                      font-weight="700"
-                    >
-                      캐릭터 정체성 보존 루프
-                    </text>
-                    <text
-                      x="250"
-                      y="90"
-                      fill="#4a4a46"
-                      font-family="Pretendard, sans-serif"
-                      font-size="11.5"
-                    >
-                      • 캐릭터 특성 메모리(Identity) 고정
-                    </text>
-                    <text
-                      x="250"
-                      y="109"
-                      fill="#4a4a46"
-                      font-family="Pretendard, sans-serif"
-                      font-size="11.5"
-                    >
-                      • 포즈 프롬프트 분해 &amp; 조건 제어
-                    </text>
-                    <text
-                      x="250"
-                      y="128"
-                      fill="#4a4a46"
-                      font-family="Pretendard, sans-serif"
-                      font-size="11.5"
-                    >
-                      • 모델 교체에도 일관성 유지
-                    </text>
-                    <rect
-                      x="250"
-                      y="139"
-                      width="166"
-                      height="16"
-                      rx="4"
-                      fill="#ffffff"
-                      stroke="#bfdbfe"
-                    />
-                    <text
-                      x="258"
-                      y="150"
-                      fill="#1d4ed8"
-                      font-family="JetBrains Mono, monospace"
-                      font-size="9.5"
-                    >
-                      Stateless → Persistent Agent
-                    </text>
-
-                    <line
-                      x1="448"
-                      y1="90"
-                      x2="486"
-                      y2="90"
-                      stroke="#1d4ed8"
-                      stroke-width="1.6"
-                      marker-end="url(#arrowBlue1)"
-                    />
-
-                    <!-- Step 3 -->
-                    <rect
-                      x="494"
-                      y="26"
-                      width="176"
-                      height="128"
-                      rx="12"
-                      fill="#ffffff"
-                      stroke="#e6e5e0"
-                      stroke-width="1.5"
-                    />
-                    <text
-                      x="510"
-                      y="52"
-                      fill="#0f766e"
-                      font-family="JetBrains Mono, monospace"
-                      font-size="10.5"
-                      font-weight="700"
-                    >
-                      03 · LOCAL RUNTIME
-                    </text>
-                    <text
-                      x="510"
-                      y="76"
-                      fill="#141413"
-                      font-family="Pretendard, sans-serif"
-                      font-size="14"
-                      font-weight="700"
-                    >
-                      16GB VRAM 관리
-                    </text>
-                    <text
-                      x="510"
-                      y="98"
-                      fill="#4a4a46"
-                      font-family="Pretendard, sans-serif"
-                      font-size="11.5"
-                    >
-                      오픈소스 이미지 모델
-                    </text>
-                    <text
-                      x="510"
-                      y="115"
-                      fill="#4a4a46"
-                      font-family="Pretendard, sans-serif"
-                      font-size="11.5"
-                    >
-                      안정적 로컬 메모리 운용
-                    </text>
-                    <rect
-                      x="510"
-                      y="128"
-                      width="132"
-                      height="16"
-                      rx="4"
-                      fill="#f0fdfa"
-                      stroke="#99f6e4"
-                    />
-                    <text
-                      x="517"
-                      y="139"
-                      fill="#0f766e"
-                      font-family="JetBrains Mono, monospace"
-                      font-size="9.5"
-                    >
-                      Single 16GB Local GPU
-                    </text>
-
-                    <line
-                      x1="670"
-                      y1="90"
-                      x2="706"
-                      y2="90"
-                      stroke="#1d4ed8"
-                      stroke-width="1.6"
-                      marker-end="url(#arrowBlue1)"
-                    />
-
-                    <!-- Step 4 -->
-                    <rect
-                      x="714"
-                      y="26"
-                      width="154"
-                      height="128"
-                      rx="12"
-                      fill="#ffffff"
-                      stroke="#141413"
-                      stroke-width="1.5"
-                      stroke-dasharray="4 3"
-                    />
-                    <text
-                      x="730"
-                      y="52"
-                      fill="#75756f"
-                      font-family="JetBrains Mono, monospace"
-                      font-size="10.5"
-                      font-weight="700"
-                    >
-                      04 · OUTPUT
-                    </text>
-                    <text
-                      x="730"
-                      y="76"
-                      fill="#141413"
-                      font-family="Pretendard, sans-serif"
-                      font-size="14"
-                      font-weight="700"
-                    >
-                      포즈 시퀀스
-                    </text>
-                    <text
-                      x="730"
-                      y="98"
-                      fill="#4a4a46"
-                      font-family="Pretendard, sans-serif"
-                      font-size="11.5"
-                    >
-                      동일 캐릭터의 다양한
-                    </text>
-                    <text
-                      x="730"
-                      y="115"
-                      fill="#4a4a46"
-                      font-family="Pretendard, sans-serif"
-                      font-size="11.5"
-                    >
-                      포즈 이미지 생성
-                    </text>
-                    <rect
-                      x="730"
-                      y="128"
-                      width="122"
-                      height="16"
-                      rx="4"
-                      fill="#fffbeb"
-                      stroke="#fde68a"
-                    />
-                    <text
-                      x="736"
-                      y="139"
-                      fill="#b45309"
-                      font-family="JetBrains Mono, monospace"
-                      font-size="9.2"
-                    >
-                      Next: 웹툰 생성 툴
-                    </text>
-                  </svg>
-                </div>
-              </div>
-
-              <div class="gallery-wrapper" data-gallery="figure-factory">
-                <div class="gallery-header">
-                  <div class="gallery-label">
-                    <span>Generation Showcase · 4 Views</span>
-                    <span class="gallery-hint"
-                      >이미지를 클릭하면 크게 볼 수 있습니다</span
-                    >
-                  </div>
-                  <div class="gallery-controls">
-                    <button
-                      class="gallery-nav-btn"
-                      type="button"
-                      data-dir="-1"
-                      aria-label="이전 스크린샷"
-                    >
-                      ‹
-                    </button>
-                    <button
-                      class="gallery-nav-btn"
-                      type="button"
-                      data-dir="1"
-                      aria-label="다음 스크린샷"
-                    >
-                      ›
-                    </button>
-                  </div>
-                </div>
-                <div class="gallery-strip gallery-quad">
-                  <figure
-                    class="shot-card print-pick"
-                    role="button"
-                    tabindex="0"
-                    data-lightbox-group="figure-factory"
-                    data-src="figure_factory/screenshot_1.png"
-                    data-caption="01 · 레퍼런스 시드 (의상 및 스튜디오 구도 기준)"
-                  >
-                    <img
-                      src="figure_factory/screenshot_1.png"
-                      alt="Figure Factory 레퍼런스 시드 이미지"
-                    />
-                    <figcaption class="shot-caption">
-                      01 · 레퍼런스 시드
-                    </figcaption>
-                  </figure>
-                  <figure
-                    class="shot-card print-pick"
-                    role="button"
-                    tabindex="0"
-                    data-lightbox-group="figure-factory"
-                    data-src="figure_factory/screenshot_2.png"
-                    data-caption="02 · 동일 의상과 구도를 유지하며 정의한 타깃 캐릭터 정체성"
-                  >
-                    <img
-                      src="figure_factory/screenshot_2.png"
-                      alt="Figure Factory 캐릭터 정체성 정의 이미지"
-                    />
-                    <figcaption class="shot-caption">
-                      02 · 캐릭터 정체성 정의
-                    </figcaption>
-                  </figure>
-                  <figure
-                    class="shot-card print-pick"
-                    role="button"
-                    tabindex="0"
-                    data-lightbox-group="figure-factory"
-                    data-src="figure_factory/screenshot_3.png"
-                    data-caption="03 · 3D 마네킹 및 전신·손·얼굴 키포인트 스켈레톤 포즈 제어"
-                  >
-                    <img
-                      src="figure_factory/screenshot_3.png"
-                      alt="Figure Factory 포즈 스켈레톤 제어"
-                    />
-                    <figcaption class="shot-caption">
-                      03 · 포즈 스켈레톤 제어
-                    </figcaption>
-                  </figure>
-                  <figure
-                    class="shot-card print-pick"
-                    role="button"
-                    tabindex="0"
-                    data-lightbox-group="figure-factory"
-                    data-src="figure_factory/screenshot_4.png"
-                    data-caption="04 · 캐릭터 정체성과 의상을 보존하며 새로운 포즈로 생성한 최종 결과물"
-                  >
-                    <img
-                      src="figure_factory/screenshot_4.png"
-                      alt="Figure Factory 일관성 유지 포즈 생성 결과"
-                    />
-                    <figcaption class="shot-caption">
-                      04 · 일관성 유지 포즈 생성
-                    </figcaption>
-                  </figure>
-                </div>
-              </div>
-            </article>
-
-            <!-- ==============================================================
-               PROJECT 04: ICASSP 2027 Audio-Editing Challenge
-               ============================================================== -->
-            <article class="project-card" data-category="agent">
-              <div class="project-top">
-                <div class="project-identity">
-                  <div class="project-emblem" aria-hidden="true">
-                    <svg
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="currentColor"
-                      stroke-width="1.8"
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                    >
-                      <path d="M2 12h2" />
-                      <path d="M6 8v8" />
-                      <path d="M10 4v16" />
-                      <path d="M14 7v10" />
-                      <path d="M18 9v6" />
-                      <path d="M22 12h-2" />
-                    </svg>
-                  </div>
-                  <div>
-                    <div class="project-title-row">
-                      <span class="project-index">04</span>
-                      <h3 class="project-name">
-                        ICASSP 2027 Audio-Editing Challenge
-                      </h3>
-                      <span class="tag tag-accent">AI Agent · 국제대회</span>
-                    </div>
-                    <div class="project-meta">
-                      <span class="mono">2026.09 – 2026.12</span>
-                      <span class="dot-sep">·</span>
-                      <span>박사 1학기 팀 프로젝트 (상하이교통대 주최)</span>
-                      <span class="dot-sep">·</span>
-                      <span class="mono">종합 13위</span>
-                    </div>
-                  </div>
-                </div>
-
-                <div class="project-links">
-                  <a
-                    class="project-link"
-                    href="https://audio-editing-challenge.github.io/"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    >대회 공식 페이지 ↗</a
-                  >
-                </div>
-              </div>
-
-              <div class="project-body">
-                <div>
-                  <p class="project-lead">
-                    자연어 명령만으로 오디오를 분석·변형·합성하는 에이전틱
-                    오디오 편집 시스템을 설계해 국제 학술대회 챌린지에서 종합
-                    13위를 기록한 팀 프로젝트.
-                  </p>
-                  <p class="project-story">
-                    전통적 결정론적 소프트웨어와 확연히 대비되는
-                    <strong>에이전틱 시스템의 구조와 설계 원리</strong>를 체득한
-                    전환점이 된 프로젝트입니다. 주최 측이 제공한 베이스라인의
-                    실행 로그를 전수 분석해 성능 저하 원인을 규명하고,
-                    아키텍처를 점진적으로 고도화하며 도구 체계와 외부 SOTA
-                    모델을 체계적으로 통합했습니다.
-                  </p>
-                  <div class="project-callout">
-                    <strong>연구적 의미:</strong>
-                    종합 13위라는 결과 이상의 큰 수확은 “로그 분석 → 실패 유형
-                    분류 → 도구 세분화 및 파라미터 재설계”라는 에이전트 개선
-                    방법론을 몸으로 익힌 점이며, 이는 곧바로
-                    <strong>Figure Factory</strong>와
-                    <strong>KRiders 자율 운영 에이전트</strong> 기획으로
-                    이어졌습니다.
-                  </div>
-                </div>
-
-                <div class="project-highlights-box">
-                  <h4 class="highlights-heading">핵심 기여 및 아키텍처 개선</h4>
-                  <ul class="highlights-list">
-                    <li>
-                      <strong>로그 기반 실패 원인 규명:</strong> 베이스라인
-                      에이전트의 작업 로그를 정밀 분석해 추론 오류·도구
-                      오용·파라미터 누락 등 성능 저하 요인을 체계적으로 도출
-                    </li>
-                    <li>
-                      <strong>도구 세분화 &amp; 파라미터 설계:</strong> 복합적인
-                      자연어 편집 요구에 정확히 대응할 수 있도록 에이전트 도구
-                      인터페이스와 입력 스키마를 재설계
-                    </li>
-                    <li>
-                      <strong>다중 SOTA 모델 탐색·통합:</strong> 신규 사운드
-                      생성용 Text-to-Audio 모델(<strong>TangoFlux</strong>),
-                      레퍼런스 기반 음성 변조용 <strong>Seed-VC</strong> 등 작업
-                      특화 모델을 도구로 통합
-                    </li>
-                  </ul>
-                  <div class="tag-row">
-                    <span class="tag tag-accent">Audio Editing Agent</span>
-                    <span class="tag">Log Failure Analysis</span>
-                    <span class="tag">Tool Schema Design</span>
-                    <span class="tag">TangoFlux</span>
-                    <span class="tag">Seed-VC</span>
-                  </div>
-                </div>
-              </div>
-
-              <!-- Bespoke Editorial Architecture Diagram -->
-              <div class="diagram-frame">
-                <div class="gallery-header">
-                  <div class="gallery-label">
-                    <span
-                      >Baseline Refinement &amp; Tool Routing Architecture</span
-                    >
-                  </div>
-                </div>
-                <div class="diagram-canvas">
-                  <svg
-                    viewBox="0 0 880 198"
-                    fill="none"
-                    xmlns="http://www.w3.org/2000/svg"
-                    role="img"
-                    aria-label="ICASSP 2027 오디오 편집 에이전트 아키텍처"
-                  >
-                    <defs>
-                      <marker
-                        id="arrowBlue2"
-                        viewBox="0 0 10 10"
-                        refX="8"
-                        refY="5"
-                        markerWidth="6"
-                        markerHeight="6"
-                        orient="auto-start-reverse"
-                      >
-                        <path d="M 0 1 L 10 5 L 0 9 z" fill="#1d4ed8" />
-                      </marker>
-                    </defs>
-
-                    <!-- Left Input -->
-                    <rect
-                      x="12"
-                      y="34"
-                      width="166"
-                      height="124"
-                      rx="12"
-                      fill="#ffffff"
-                      stroke="#e6e5e0"
-                      stroke-width="1.5"
-                    />
-                    <text
-                      x="28"
-                      y="60"
-                      fill="#1d4ed8"
-                      font-family="JetBrains Mono, monospace"
-                      font-size="10.5"
-                      font-weight="700"
-                    >
-                      INPUT
-                    </text>
-                    <text
-                      x="28"
-                      y="84"
-                      fill="#141413"
-                      font-family="Pretendard, sans-serif"
-                      font-size="14"
-                      font-weight="700"
-                    >
-                      오디오 + 지시문
-                    </text>
-                    <text
-                      x="28"
-                      y="106"
-                      fill="#4a4a46"
-                      font-family="Pretendard, sans-serif"
-                      font-size="11.5"
-                    >
-                      원본 오디오 파일과
-                    </text>
-                    <text
-                      x="28"
-                      y="123"
-                      fill="#4a4a46"
-                      font-family="Pretendard, sans-serif"
-                      font-size="11.5"
-                    >
-                      자연어 편집 요청 입력
-                    </text>
-
-                    <line
-                      x1="178"
-                      y1="96"
-                      x2="216"
-                      y2="96"
-                      stroke="#1d4ed8"
-                      stroke-width="1.6"
-                      marker-end="url(#arrowBlue2)"
-                    />
-
-                    <!-- Center Planner -->
-                    <rect
-                      x="224"
-                      y="16"
-                      width="224"
-                      height="160"
-                      rx="12"
-                      fill="#eff6ff"
-                      stroke="#bfdbfe"
-                      stroke-width="1.5"
-                    />
-                    <text
-                      x="240"
-                      y="42"
-                      fill="#1d4ed8"
-                      font-family="JetBrains Mono, monospace"
-                      font-size="10.5"
-                      font-weight="700"
-                    >
-                      REFINED AGENT PLANNER
-                    </text>
-                    <text
-                      x="240"
-                      y="66"
-                      fill="#141413"
-                      font-family="Pretendard, sans-serif"
-                      font-size="14"
-                      font-weight="700"
-                    >
-                      고도화된 편집 에이전트
-                    </text>
-                    <text
-                      x="240"
-                      y="88"
-                      fill="#4a4a46"
-                      font-family="Pretendard, sans-serif"
-                      font-size="11.5"
-                    >
-                      • 베이스라인 로그 분석 기반 설계 개선
-                    </text>
-                    <text
-                      x="240"
-                      y="107"
-                      fill="#4a4a46"
-                      font-family="Pretendard, sans-serif"
-                      font-size="11.5"
-                    >
-                      • 세분화된 도구 &amp; 파라미터 스키마
-                    </text>
-                    <text
-                      x="240"
-                      y="126"
-                      fill="#4a4a46"
-                      font-family="Pretendard, sans-serif"
-                      font-size="11.5"
-                    >
-                      • 복합 편집 태스크 단계별 라우팅
-                    </text>
-                    <rect
-                      x="240"
-                      y="142"
-                      width="160"
-                      height="18"
-                      rx="4"
-                      fill="#ffffff"
-                      stroke="#bfdbfe"
-                    />
-                    <text
-                      x="248"
-                      y="154"
-                      fill="#1d4ed8"
-                      font-family="JetBrains Mono, monospace"
-                      font-size="9.5"
-                    >
-                      Iterative Log-Driven Loop
-                    </text>
-
-                    <!-- Fan out arrows to 3 tools -->
-                    <line
-                      x1="448"
-                      y1="54"
-                      x2="492"
-                      y2="42"
-                      stroke="#1d4ed8"
-                      stroke-width="1.5"
-                      marker-end="url(#arrowBlue2)"
-                    />
-                    <line
-                      x1="448"
-                      y1="96"
-                      x2="492"
-                      y2="96"
-                      stroke="#1d4ed8"
-                      stroke-width="1.5"
-                      marker-end="url(#arrowBlue2)"
-                    />
-                    <line
-                      x1="448"
-                      y1="138"
-                      x2="492"
-                      y2="150"
-                      stroke="#1d4ed8"
-                      stroke-width="1.5"
-                      marker-end="url(#arrowBlue2)"
-                    />
-
-                    <!-- 3 Specialized Tools -->
-                    <rect
-                      x="500"
-                      y="16"
-                      width="212"
-                      height="48"
-                      rx="9"
-                      fill="#ffffff"
-                      stroke="#e6e5e0"
-                      stroke-width="1.5"
-                    />
-                    <text
-                      x="514"
-                      y="37"
-                      fill="#141413"
-                      font-family="JetBrains Mono, monospace"
-                      font-size="12"
-                      font-weight="700"
-                    >
-                      TangoFlux
-                    </text>
-                    <text
-                      x="514"
-                      y="53"
-                      fill="#4a4a46"
-                      font-family="Pretendard, sans-serif"
-                      font-size="11"
-                    >
-                      Text-to-Audio 신규 효과음·소리 생성
-                    </text>
-
-                    <rect
-                      x="500"
-                      y="72"
-                      width="212"
-                      height="48"
-                      rx="9"
-                      fill="#ffffff"
-                      stroke="#e6e5e0"
-                      stroke-width="1.5"
-                    />
-                    <text
-                      x="514"
-                      y="93"
-                      fill="#141413"
-                      font-family="JetBrains Mono, monospace"
-                      font-size="12"
-                      font-weight="700"
-                    >
-                      Seed-VC
-                    </text>
-                    <text
-                      x="514"
-                      y="109"
-                      fill="#4a4a46"
-                      font-family="Pretendard, sans-serif"
-                      font-size="11"
-                    >
-                      레퍼런스 기반 음성 변조 (VC)
-                    </text>
-
-                    <rect
-                      x="500"
-                      y="128"
-                      width="212"
-                      height="48"
-                      rx="9"
-                      fill="#ffffff"
-                      stroke="#e6e5e0"
-                      stroke-width="1.5"
-                    />
-                    <text
-                      x="514"
-                      y="149"
-                      fill="#141413"
-                      font-family="JetBrains Mono, monospace"
-                      font-size="12"
-                      font-weight="700"
-                    >
-                      Granular Audio Tools
-                    </text>
-                    <text
-                      x="514"
-                      y="165"
-                      fill="#4a4a46"
-                      font-family="Pretendard, sans-serif"
-                      font-size="11"
-                    >
-                      세분화된 DSP · 합성 · 구간 편집 도구
-                    </text>
-
-                    <!-- Converge to output -->
-                    <line
-                      x1="712"
-                      y1="42"
-                      x2="748"
-                      y2="82"
-                      stroke="#1d4ed8"
-                      stroke-width="1.5"
-                      marker-end="url(#arrowBlue2)"
-                    />
-                    <line
-                      x1="712"
-                      y1="96"
-                      x2="748"
-                      y2="96"
-                      stroke="#1d4ed8"
-                      stroke-width="1.5"
-                      marker-end="url(#arrowBlue2)"
-                    />
-                    <line
-                      x1="712"
-                      y1="150"
-                      x2="748"
-                      y2="110"
-                      stroke="#1d4ed8"
-                      stroke-width="1.5"
-                      marker-end="url(#arrowBlue2)"
-                    />
-
-                    <rect
-                      x="756"
-                      y="46"
-                      width="112"
-                      height="100"
-                      rx="12"
-                      fill="#141413"
-                    />
-                    <text
-                      x="772"
-                      y="74"
-                      fill="#93c5fd"
-                      font-family="JetBrains Mono, monospace"
-                      font-size="10"
-                      font-weight="700"
-                    >
-                      RESULT
-                    </text>
-                    <text
-                      x="772"
-                      y="98"
-                      fill="#ffffff"
-                      font-family="Pretendard, sans-serif"
-                      font-size="13.5"
-                      font-weight="700"
-                    >
-                      편집 오디오
-                    </text>
-                    <text
-                      x="772"
-                      y="122"
-                      fill="#d4d3cc"
-                      font-family="JetBrains Mono, monospace"
-                      font-size="11"
-                    >
-                      Rank #13
-                    </text>
-                  </svg>
-                </div>
-              </div>
-
-              <div class="gallery-wrapper" data-gallery="audio-editor">
-                <div class="gallery-header">
-                  <div class="gallery-label">
-                    <span>Challenge Showcase · 2 Views</span>
-                    <span class="gallery-hint"
-                      >이미지를 클릭하면 크게 볼 수 있습니다</span
-                    >
-                  </div>
-                </div>
-                <div class="gallery-strip gallery-landscape">
-                  <figure
-                    class="shot-card wide-banner print-pick"
-                    role="button"
-                    tabindex="0"
-                    data-lightbox-group="audio-editor"
-                    data-src="audio_editor/challenge_logo.png"
-                    data-caption="MMAE · ICASSP 2027 Audio Editing Challenge 공식 로고"
-                  >
-                    <img
-                      src="audio_editor/challenge_logo.png"
-                      alt="ICASSP 2027 Audio Editing Challenge 공식 로고"
-                    />
-                    <figcaption class="shot-caption">
-                      ICASSP 2027 공식 로고
-                    </figcaption>
-                  </figure>
-                  <figure
-                    class="shot-card wide-shot print-pick"
-                    role="button"
-                    tabindex="0"
-                    data-lightbox-group="audio-editor"
-                    data-src="audio_editor/leaderboard.png"
-                    data-caption="ICASSP 2027 Audio Editing Challenge 최종 리더보드 — Sogang Audio Editors 종합 13위 (Exact Match 0.1460 · Instruction Following 0.5470 · Consistency 0.8755)"
-                  >
-                    <img
-                      src="audio_editor/leaderboard.png"
-                      alt="ICASSP 2027 Audio Editing Challenge 리더보드 (13위 Sogang Audio Editors)"
-                    />
-                    <figcaption class="shot-caption">
-                      최종 리더보드 · 종합 13위 (Sogang Audio Editors)
-                    </figcaption>
-                  </figure>
-                </div>
-              </div>
-            </article>
-
-            <!-- ==============================================================
-               PROJECT 05: Body-Tracker
-               ============================================================== -->
-            <article class="project-card" data-category="mobile">
-              <div class="project-top">
-                <div class="project-identity">
-                  <img
-                    class="project-icon"
-                    src="body_tracker/app_icon.png"
-                    alt="Body-Tracker 앱 아이콘"
-                  />
-                  <div>
-                    <div class="project-title-row">
-                      <span class="project-index">05</span>
-                      <h3 class="project-name">Body-Tracker</h3>
-                      <span class="tag tag-amber">모바일 · 온디바이스 ML</span>
-                    </div>
-                    <div class="project-meta">
-                      <span class="mono">2026</span>
-                      <span class="dot-sep">·</span>
-                      <span>Android, iOS</span>
-                      <span class="dot-sep">·</span>
-                      <span class="mono">Flutter · On-Device ML · AdMob</span>
-                    </div>
-                  </div>
-                </div>
-
-                <div class="project-links">
-                  <a
-                    class="project-link"
-                    href="https://play.google.com/store/apps/details?id=dev.bluelemonade.bodytracker"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    >Google Play ↗</a
-                  >
-                  <a
-                    class="project-link"
-                    href="https://apps.apple.com/us/app/body-tracker/id6816293269"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    >App Store ↗</a
-                  >
-                  <a
-                    class="project-link"
-                    href="https://github.com/GrandNewStart/body_tracker"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    >GitHub (Flutter) ↗</a
-                  >
-                </div>
-              </div>
-
-              <div class="project-body">
-                <div>
-                  <p class="project-lead">
-                    온디바이스 인체·얼굴 감지 모델과 음성 가이드를 결합해 매일
-                    4면(앞·뒤·좌·우)의 신체 변화를 자동 촬영하고 타임랩스
-                    슬라이드쇼로 렌더링하는 프라이버시 중심 바디 트래킹 앱.
-                  </p>
-                  <p class="project-story">
-                    “AI 바이브 코딩으로 실제 수익형 앱 출시가 어디까지 빨라질 수
-                    있는가”를 직접 검증한 실험작입니다. 다이어트 중 혼자 전신
-                    사진을 찍기 불편하다는 일상적 문제에서 출발해, Claude와
-                    협업하며
-                    <strong>30분 만에 핵심 프로토타입</strong>을 완성하고 일주일
-                    만에 자동 얼굴 모자이크, 보상형 광고(Google AdMob), 일일
-                    알림까지 갖춰 양대 스토어에 정식 출시했습니다.
-                  </p>
-                  <div class="project-callout">
-                    <strong>핵심 인사이트:</strong>
-                    인체·얼굴 감지 ML, 실시간 음성 유도, 영상 인코딩 등 구현
-                    난도가 높은 요소들을 AI 협업으로 단숨에 돌파하며, 이제는
-                    <strong>명확한 문제 정의와 폭넓은 기술적 이해</strong>가
-                    제품 출시 속도를 결정짓는 시대임을 실전으로 증명했습니다.
-                  </div>
-                </div>
-
-                <div class="project-highlights-box">
-                  <h4 class="highlights-heading">핵심 기능 및 구현</h4>
-                  <ul class="highlights-list">
-                    <li>
-                      <strong>핸즈프리 자동 4면 촬영:</strong> 온디바이스 인체
-                      감지 모델로 카메라 프레임 내 사용자 위치를 실시간 판별하고
-                      음성 안내 후 자동 촬영 반복
-                    </li>
-                    <li>
-                      <strong>완전 오프라인 프라이버시:</strong> 얼굴 감지 모델
-                      기반 자동 모자이크 지원, 모든 사진 데이터는 기기 외부로
-                      전송되지 않고 로컬에만 보관
-                    </li>
-                    <li>
-                      <strong>타임랩스 영상 생성 &amp; 수익화:</strong> 누적된
-                      기록을 슬라이드쇼 영상으로 렌더링하며 30초 보상형
-                      광고(AdMob) 연동을 통한 수익 모델 구현
-                    </li>
-                    <li>
-                      <strong>습관 형성 UX:</strong> 매일 지정 시간에 촬영
-                      리마인더 알림 제공
-                    </li>
-                  </ul>
-                  <div class="tag-row">
-                    <span class="tag">Flutter</span>
-                    <span class="tag">Body &amp; Face Detection ML</span>
-                    <span class="tag">Voice Guidance</span>
-                    <span class="tag">Video Rendering</span>
-                    <span class="tag">Google AdMob</span>
-                  </div>
-                </div>
-              </div>
-
-              <div class="gallery-wrapper" data-gallery="body">
-                <div class="gallery-header">
-                  <div class="gallery-label">
-                    <span>App Showcase · 4 Views</span>
-                    <span class="gallery-hint"
-                      >이미지를 클릭하면 크게 볼 수 있습니다</span
-                    >
-                  </div>
-                  <div class="gallery-controls">
-                    <button
-                      class="gallery-nav-btn"
-                      type="button"
-                      data-dir="-1"
-                      aria-label="이전 스크린샷"
-                    >
-                      ‹
-                    </button>
-                    <button
-                      class="gallery-nav-btn"
-                      type="button"
-                      data-dir="1"
-                      aria-label="다음 스크린샷"
-                    >
-                      ›
-                    </button>
-                  </div>
-                </div>
-                <div class="gallery-strip">
-                  <figure
-                    class="shot-card print-pick"
-                    role="button"
-                    tabindex="0"
-                    data-lightbox-group="body"
-                    data-src="body_tracker/01.png"
-                    data-caption="Body-Tracker — See How Your Body Changes"
-                  >
-                    <img
-                      src="body_tracker/01.png"
-                      alt="Body-Tracker 스플래시 화면"
-                    />
-                    <figcaption class="shot-caption">Body-Tracker</figcaption>
-                  </figure>
-                  <figure
-                    class="shot-card print-pick"
-                    role="button"
-                    tabindex="0"
-                    data-lightbox-group="body"
-                    data-src="body_tracker/02.png"
-                    data-caption="매일 앞·좌·뒤·우 4면 신체 사진과 체중 기록 타임라인"
-                  >
-                    <img
-                      src="body_tracker/02.png"
-                      alt="Body-Tracker 4면 기록 타임라인"
-                    />
-                    <figcaption class="shot-caption">
-                      4면 데일리 타임라인
-                    </figcaption>
-                  </figure>
-                  <figure
-                    class="shot-card print-pick"
-                    role="button"
-                    tabindex="0"
-                    data-lightbox-group="body"
-                    data-src="body_tracker/03.png"
-                    data-caption="매일 정해진 시간에 촬영을 잊지 않도록 돕는 알림 설정"
-                  >
-                    <img
-                      src="body_tracker/03.png"
-                      alt="Body-Tracker 알림 시간 설정"
-                    />
-                    <figcaption class="shot-caption">일일 촬영 알림</figcaption>
-                  </figure>
-                  <figure
-                    class="shot-card print-pick"
-                    role="button"
-                    tabindex="0"
-                    data-lightbox-group="body"
-                    data-src="body_tracker/04.png"
-                    data-caption="누적 기록의 슬라이드쇼 타임랩스 영상 렌더링 설정"
-                  >
-                    <img
-                      src="body_tracker/04.png"
-                      alt="Body-Tracker 타임라인 비디오 렌더링"
-                    />
-                    <figcaption class="shot-caption">
-                      타임랩스 영상 생성
-                    </figcaption>
-                  </figure>
-                </div>
-              </div>
-            </article>
-
-            <!-- ==============================================================
-               PROJECT 06: Moau (모아유)
+          <div class="projects-list"><!-- ==============================================================
+               PROJECT 01: Moau (모아유)
                ============================================================== -->
             <article class="project-card" data-category="mobile">
               <div class="project-top">
@@ -2124,7 +549,7 @@
                   />
                   <div>
                     <div class="project-title-row">
-                      <span class="project-index">06</span>
+                      <span class="project-index">01</span>
                       <h3 class="project-name">모아유 (Moau)</h3>
                       <span class="tag tag-amber">모바일 · 창업대회 대상</span>
                     </div>
@@ -2138,23 +563,32 @@
                   </div>
                 </div>
 
-                <div class="project-links">
-                  <a
-                    class="project-link"
-                    href="https://play.google.com/store/apps/details?id=com.moau.moau"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    >Google Play ↗</a
-                  >
-                  <a
-                    class="project-link"
-                    href="https://apps.apple.com/kr/app/%EB%AA%A8%EC%95%84%EC%9C%A0-%EC%98%A4%ED%94%84%EB%9D%BC%EC%9D%B8-%EB%A7%81%ED%81%AC-%EC%A0%80%EC%9E%A5-%EC%95%B1/id6743262253"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    >App Store ↗</a
-                  >
-                </div>
               </div>
+
+              <dl class="ref-links project-ref-links" aria-label="프로젝트 링크">
+                <div class="ref-link-row">
+                  <dt>Google Play</dt>
+                  <dd>
+                    <a
+                      href="https://play.google.com/store/apps/details?id=com.moau.moau"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      >https://play.google.com/store/apps/details?id=com.moau.moau</a
+                    >
+                  </dd>
+                </div>
+                <div class="ref-link-row">
+                  <dt>App Store</dt>
+                  <dd>
+                    <a
+                      href="https://apps.apple.com/kr/app/%EB%AA%A8%EC%95%84%EC%9C%A0-%EC%98%A4%ED%94%84%EB%9D%BC%EC%9D%B8-%EB%A7%81%ED%81%AC-%EC%A0%80%EC%9E%A5-%EC%95%B1/id6743262253"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      >https://apps.apple.com/kr/app/id6743262253</a
+                    >
+                  </dd>
+                </div>
+              </dl>
 
               <div class="project-body">
                 <div>
@@ -2218,27 +652,6 @@
                 <div class="gallery-header">
                   <div class="gallery-label">
                     <span>App Showcase · 5 Views</span>
-                    <span class="gallery-hint"
-                      >이미지를 클릭하면 크게 볼 수 있습니다</span
-                    >
-                  </div>
-                  <div class="gallery-controls">
-                    <button
-                      class="gallery-nav-btn"
-                      type="button"
-                      data-dir="-1"
-                      aria-label="이전 스크린샷"
-                    >
-                      ‹
-                    </button>
-                    <button
-                      class="gallery-nav-btn"
-                      type="button"
-                      data-dir="1"
-                      aria-label="다음 스크린샷"
-                    >
-                      ›
-                    </button>
                   </div>
                 </div>
                 <div class="gallery-strip">
@@ -2315,6 +728,1700 @@
                   </figure>
                 </div>
               </div>
+            </article><!-- ==============================================================
+               PROJECT 02: Body-Tracker
+               ============================================================== -->
+            <article class="project-card" data-category="mobile">
+              <div class="project-top">
+                <div class="project-identity">
+                  <img
+                    class="project-icon"
+                    src="body_tracker/app_icon.png"
+                    alt="Body-Tracker 앱 아이콘"
+                  />
+                  <div>
+                    <div class="project-title-row">
+                      <span class="project-index">02</span>
+                      <h3 class="project-name">Body-Tracker</h3>
+                      <span class="tag tag-amber">모바일 · 온디바이스 ML</span>
+                    </div>
+                    <div class="project-meta">
+                      <span class="mono">2026</span>
+                      <span class="dot-sep">·</span>
+                      <span>Android, iOS</span>
+                      <span class="dot-sep">·</span>
+                      <span class="mono">Flutter · On-Device ML · AdMob</span>
+                    </div>
+                  </div>
+                </div>
+
+              </div>
+
+              <dl class="ref-links project-ref-links" aria-label="프로젝트 링크">
+                <div class="ref-link-row">
+                  <dt>Google Play</dt>
+                  <dd>
+                    <a
+                      href="https://play.google.com/store/apps/details?id=dev.bluelemonade.bodytracker"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      >https://play.google.com/store/apps/details?id=dev.bluelemonade.bodytracker</a
+                    >
+                  </dd>
+                </div>
+                <div class="ref-link-row">
+                  <dt>App Store</dt>
+                  <dd>
+                    <a
+                      href="https://apps.apple.com/us/app/body-tracker/id6816293269"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      >https://apps.apple.com/us/app/body-tracker/id6816293269</a
+                    >
+                  </dd>
+                </div>
+                <div class="ref-link-row">
+                  <dt>GitHub (Flutter)</dt>
+                  <dd>
+                    <a
+                      href="https://github.com/GrandNewStart/body_tracker"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      >https://github.com/GrandNewStart/body_tracker</a
+                    >
+                  </dd>
+                </div>
+              </dl>
+
+              <div class="project-body">
+                <div>
+                  <p class="project-lead">
+                    온디바이스 인체·얼굴 감지 모델과 음성 가이드를 결합해 매일
+                    4면(앞·뒤·좌·우)의 신체 변화를 자동 촬영하고 타임랩스
+                    슬라이드쇼로 렌더링하는 프라이버시 중심 바디 트래킹 앱.
+                  </p>
+                  <p class="project-story">
+                    “AI 바이브 코딩으로 실제 수익형 앱 출시가 어디까지 빨라질 수
+                    있는가”를 직접 검증한 실험작입니다. 다이어트 중 혼자 전신
+                    사진을 찍기 불편하다는 일상적 문제에서 출발해, Claude와
+                    협업하며
+                    <strong>30분 만에 핵심 프로토타입</strong>을 완성하고 일주일
+                    만에 자동 얼굴 모자이크, 보상형 광고(Google AdMob), 일일
+                    알림까지 갖춰 양대 스토어에 정식 출시했습니다.
+                  </p>
+                  <div class="project-callout">
+                    <strong>핵심 인사이트:</strong>
+                    인체·얼굴 감지 ML, 실시간 음성 유도, 영상 인코딩 등 구현
+                    난도가 높은 요소들을 AI 협업으로 단숨에 돌파하며, 이제는
+                    <strong>명확한 문제 정의와 폭넓은 기술적 이해</strong>가
+                    제품 출시 속도를 결정짓는 시대임을 실전으로 증명했습니다.
+                  </div>
+                </div>
+
+                <div class="project-highlights-box">
+                  <h4 class="highlights-heading">핵심 기능 및 구현</h4>
+                  <ul class="highlights-list">
+                    <li>
+                      <strong>핸즈프리 자동 4면 촬영:</strong> 온디바이스 인체
+                      감지 모델로 카메라 프레임 내 사용자 위치를 실시간 판별하고
+                      음성 안내 후 자동 촬영 반복
+                    </li>
+                    <li>
+                      <strong>완전 오프라인 프라이버시:</strong> 얼굴 감지 모델
+                      기반 자동 모자이크 지원, 모든 사진 데이터는 기기 외부로
+                      전송되지 않고 로컬에만 보관
+                    </li>
+                    <li>
+                      <strong>타임랩스 영상 생성 &amp; 수익화:</strong> 누적된
+                      기록을 슬라이드쇼 영상으로 렌더링하며 30초 보상형
+                      광고(AdMob) 연동을 통한 수익 모델 구현
+                    </li>
+                    <li>
+                      <strong>습관 형성 UX:</strong> 매일 지정 시간에 촬영
+                      리마인더 알림 제공
+                    </li>
+                  </ul>
+                  <div class="tag-row">
+                    <span class="tag">Flutter</span>
+                    <span class="tag">Body &amp; Face Detection ML</span>
+                    <span class="tag">Voice Guidance</span>
+                    <span class="tag">Video Rendering</span>
+                    <span class="tag">Google AdMob</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="gallery-wrapper" data-gallery="body">
+                <div class="gallery-header">
+                  <div class="gallery-label">
+                    <span>App Showcase · 4 Views</span>
+                  </div>
+                </div>
+                <div class="gallery-strip">
+                  <figure
+                    class="shot-card print-pick"
+                    role="button"
+                    tabindex="0"
+                    data-lightbox-group="body"
+                    data-src="body_tracker/01.png"
+                    data-caption="Body-Tracker — See How Your Body Changes"
+                  >
+                    <img
+                      src="body_tracker/01.png"
+                      alt="Body-Tracker 스플래시 화면"
+                    />
+                    <figcaption class="shot-caption">Body-Tracker</figcaption>
+                  </figure>
+                  <figure
+                    class="shot-card print-pick"
+                    role="button"
+                    tabindex="0"
+                    data-lightbox-group="body"
+                    data-src="body_tracker/02.png"
+                    data-caption="매일 앞·좌·뒤·우 4면 신체 사진과 체중 기록 타임라인"
+                  >
+                    <img
+                      src="body_tracker/02.png"
+                      alt="Body-Tracker 4면 기록 타임라인"
+                    />
+                    <figcaption class="shot-caption">
+                      4면 데일리 타임라인
+                    </figcaption>
+                  </figure>
+                  <figure
+                    class="shot-card print-pick"
+                    role="button"
+                    tabindex="0"
+                    data-lightbox-group="body"
+                    data-src="body_tracker/03.png"
+                    data-caption="매일 정해진 시간에 촬영을 잊지 않도록 돕는 알림 설정"
+                  >
+                    <img
+                      src="body_tracker/03.png"
+                      alt="Body-Tracker 알림 시간 설정"
+                    />
+                    <figcaption class="shot-caption">일일 촬영 알림</figcaption>
+                  </figure>
+                  <figure
+                    class="shot-card print-pick"
+                    role="button"
+                    tabindex="0"
+                    data-lightbox-group="body"
+                    data-src="body_tracker/04.png"
+                    data-caption="누적 기록의 슬라이드쇼 타임랩스 영상 렌더링 설정"
+                  >
+                    <img
+                      src="body_tracker/04.png"
+                      alt="Body-Tracker 타임라인 비디오 렌더링"
+                    />
+                    <figcaption class="shot-caption">
+                      타임랩스 영상 생성
+                    </figcaption>
+                  </figure>
+                </div>
+              </div>
+            </article><!-- ==============================================================
+               PROJECT 03: Project Vault
+               ============================================================== -->
+            <article class="project-card" data-category="security">
+              <div class="project-top">
+                <div class="project-identity">
+                  <img
+                    class="project-icon"
+                    src="vault/app_icon.png"
+                    alt="Project Vault 앱 아이콘"
+                  />
+                  <div>
+                    <div class="project-title-row">
+                      <span class="project-index">03</span>
+                      <h3 class="project-name">Project Vault</h3>
+                      <span class="tag tag-teal">보안 · 암호학</span>
+                    </div>
+                    <div class="project-meta">
+                      <span class="mono">2025.09 – 현재</span>
+                      <span class="dot-sep">·</span>
+                      <span>iOS</span>
+                      <span class="dot-sep">·</span>
+                      <span class="mono">SwiftUI · Go · SQLite</span>
+                    </div>
+                  </div>
+                </div>
+
+              </div>
+
+              <dl class="ref-links project-ref-links" aria-label="프로젝트 링크">
+                <div class="ref-link-row">
+                  <dt>App Store</dt>
+                  <dd>
+                    <a
+                      href="https://apps.apple.com/kr/app/vault-your-digital-safehouse/id6752532959"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      >https://apps.apple.com/kr/app/vault-your-digital-safehouse/id6752532959</a
+                    >
+                  </dd>
+                </div>
+                <div class="ref-link-row">
+                  <dt>GitHub (Web)</dt>
+                  <dd>
+                    <a
+                      href="https://github.com/GrandNewStart/vault-web"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      >https://github.com/GrandNewStart/vault-web</a
+                    >
+                  </dd>
+                </div>
+              </dl>
+
+              <div class="project-body">
+                <div>
+                  <p class="project-lead">
+                    표준 타원곡선 암호화와 독자적인 암호화 패키지
+                    포맷(‘Treasure’)으로 민감 데이터를 로컬에 보관하고, 개인정보
+                    수집 없이 안전하게 전송하는 iOS 디지털 금고.
+                  </p>
+                  <p class="project-story">
+                    실무와 대학원에서 익힌 디지털 암호학의 원리를 일반 사용자도
+                    직관적으로 쓸 수 있는 제품으로 풀어낸 대표 포트폴리오
+                    앱입니다. 10MB 이하의 텍스트·이미지 파일을 독자적인 Treasure
+                    패키지로 암호화해 저장하며, 파일 열람·내보내기·키 변경 이력
+                    추적(Audit Log)과 원터치 전체 폐기(Self-Destruct)까지
+                    제공합니다.
+                  </p>
+                  <div class="project-callout">
+                    <strong>향후 확장 방향 · Agent Security Layer:</strong>
+                    외부 앱과 연동 가능한 REST API 및
+                    <strong>MCP(Model Context Protocol) 서버</strong>를 구축해,
+                    AI 에이전트가 사용자의 민감 데이터에 안전하고 통제된
+                    방식으로 접근할 수 있는 개인 금고로 발전시킬 계획입니다.
+                  </div>
+                </div>
+
+                <div class="project-highlights-box">
+                  <h4 class="highlights-heading">핵심 설계 및 구현</h4>
+                  <ul class="highlights-list">
+                    <li>
+                      <strong>이중 계층 암호화:</strong> 사용자
+                      마스터키(비대칭키)와 파일별 대칭키(AES-GCM-256)를 결합해
+                      단일 파일 또는 전체 파일의
+                      <strong>원클릭 키 로테이션</strong> 구현
+                    </li>
+                    <li>
+                      <strong>ECIES 기반 안전 전송:</strong> ECDH 키교환과 ECDSA
+                      서명으로 온/오프라인 종단간 암호화 전송 지원
+                    </li>
+                    <li>
+                      <strong>Zero-PII 중계 서버 (Go/SQLite):</strong>
+                      공개키만으로 사용자를 식별하고 암호문만 중계하며 수령 즉시
+                      삭제해 서버 탈취 시에도 무해하도록 설계
+                    </li>
+                    <li>
+                      <strong>직관적 보안 UX:</strong> 암호학 지식이 없어도 QR
+                      기반 공개키 교환, 라이트/다크 모드, 이벤트 감사 로그를
+                      손쉽게 활용
+                    </li>
+                  </ul>
+                  <div class="tag-row">
+                    <span class="tag">AES-GCM-256</span>
+                    <span class="tag">ECDH</span>
+                    <span class="tag">ECDSA</span>
+                    <span class="tag">ECIES</span>
+                    <span class="tag">Zero-PII</span>
+                    <span class="tag">MCP Roadmap</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="gallery-wrapper" data-gallery="vault">
+                <div class="gallery-header">
+                  <div class="gallery-label">
+                    <span>App Showcase · 4 Views</span>
+                  </div>
+                </div>
+                <div class="gallery-strip">
+                  <figure
+                    class="shot-card print-pick"
+                    role="button"
+                    tabindex="0"
+                    data-lightbox-group="vault"
+                    data-src="vault/screenshot_1.PNG"
+                    data-caption="Welcome to your VAULT — 금고 메인 및 VAULT · INBOX 진입 화면"
+                  >
+                    <img
+                      src="vault/screenshot_1.PNG"
+                      alt="Project Vault 메인 홈 화면"
+                    />
+                    <figcaption class="shot-caption">VAULT 메인 홈</figcaption>
+                  </figure>
+                  <figure
+                    class="shot-card print-pick"
+                    role="button"
+                    tabindex="0"
+                    data-lightbox-group="vault"
+                    data-src="vault/screenshot_2.PNG"
+                    data-caption="암호화된 Treasure 파일 보관함 목록"
+                  >
+                    <img
+                      src="vault/screenshot_2.PNG"
+                      alt="Project Vault 암호화 파일 보관함"
+                    />
+                    <figcaption class="shot-caption">
+                      암호화 파일 보관함
+                    </figcaption>
+                  </figure>
+                  <figure
+                    class="shot-card print-pick"
+                    role="button"
+                    tabindex="0"
+                    data-lightbox-group="vault"
+                    data-src="vault/screenshot_3.PNG"
+                    data-caption="개별 Treasure 파일 정보 및 슬라이드 잠금 해제 화면"
+                  >
+                    <img
+                      src="vault/screenshot_3.PNG"
+                      alt="Project Vault Treasure 잠금 해제 화면"
+                    />
+                    <figcaption class="shot-caption">
+                      Treasure 잠금 해제
+                    </figcaption>
+                  </figure>
+                  <figure
+                    class="shot-card print-pick"
+                    role="button"
+                    tabindex="0"
+                    data-lightbox-group="vault"
+                    data-src="vault/screenshot_4.PNG"
+                    data-caption="복호화된 이미지 열람 및 원터치 재잠금 화면"
+                  >
+                    <img
+                      src="vault/screenshot_4.PNG"
+                      alt="Project Vault 복호화 이미지 열람 화면"
+                    />
+                    <figcaption class="shot-caption">
+                      복호화 열람 &amp; 즉시 잠금
+                    </figcaption>
+                  </figure>
+                </div>
+              </div>
+            </article><!-- ==============================================================
+               PROJECT 04: KRiders
+               ============================================================== -->
+            <article class="project-card" data-category="mobile">
+              <div class="project-top">
+                <div class="project-identity">
+                  <img
+                    class="project-icon"
+                    src="kriders/app_icon.png"
+                    alt="KRiders 앱 아이콘"
+                  />
+                  <div>
+                    <div class="project-title-row">
+                      <span class="project-index">04</span>
+                      <h3 class="project-name">KRiders</h3>
+                      <span class="tag tag-amber">모바일 · 풀스택</span>
+                    </div>
+                    <div class="project-meta">
+                      <span class="mono">2026.07 – 2026.10 (운영 중)</span>
+                      <span class="dot-sep">·</span>
+                      <span>Android, iOS, Web, Server</span>
+                      <span class="dot-sep">·</span>
+                      <span class="mono"
+                        >Jetpack Compose · SwiftUI · Go · PostgreSQL</span
+                      >
+                    </div>
+                  </div>
+                </div>
+
+              </div>
+
+              <dl class="ref-links project-ref-links" aria-label="프로젝트 링크">
+                <div class="ref-link-row">
+                  <dt>Google Play</dt>
+                  <dd>
+                    <a
+                      href="https://play.google.com/store/apps/details?id=dev.bluelemonade.kriders"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      >https://play.google.com/store/apps/details?id=dev.bluelemonade.kriders</a
+                    >
+                  </dd>
+                </div>
+                <div class="ref-link-row">
+                  <dt>App Store</dt>
+                  <dd>
+                    <a
+                      href="https://apps.apple.com/us/app/kriders-conquer-korea/id6796625164"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      >https://apps.apple.com/us/app/kriders-conquer-korea/id6796625164</a
+                    >
+                  </dd>
+                </div>
+              </dl>
+
+              <div class="project-body">
+                <div>
+                  <p class="project-lead">
+                    한국을 여행하는 외국인 모터사이클 라이더들을 위한 올인원
+                    소셜 커뮤니티 및 지도·내비게이션 풀스택 플랫폼.
+                  </p>
+                  <p class="project-story">
+                    2026년 한국관광공사 관광데이터 활용 공모전 출품작으로
+                    시작해, 서버·Android·iOS·웹까지 모든 계층을 1인으로 설계하고
+                    라이브 배포한 첫 풀스택 서비스입니다. 구글맵 사용이 제약되는
+                    한국 환경에서 외국인 라이더가 별도의 국산 지도 앱 없이
+                    라이딩 정보 공유, 그룹 결성, 이벤트 호스팅, 채팅과
+                    길찾기까지 한 번에 해결할 수 있도록 구성했습니다.
+                  </p>
+                  <div class="project-callout">
+                    <strong
+                      >다음 실험 · 자율 운영 &amp; 자가 개선 파이프라인:</strong
+                    >
+                    로컬 AI 에이전트가 서비스를 상시 모니터링해 약관 위반
+                    사용자를 자율 제재하고, 로그에서 버그와 개선점을 추려 코딩
+                    에이전트(Claude Code 등)에 전달해 디버깅·구현·배포까지
+                    자동화하는 자율 운영(Autonomous Ops) 테스트베드로 발전시키고
+                    있습니다.
+                  </div>
+                </div>
+
+                <div class="project-highlights-box">
+                  <h4 class="highlights-heading">핵심 설계 및 구현</h4>
+                  <ul class="highlights-list">
+                    <li>
+                      <strong>네이티브 듀얼 클라이언트 + Go 백엔드:</strong>
+                      Android(Jetpack Compose), iOS(SwiftUI), Go + PostgreSQL
+                      서버를 모두 직접 설계·구현
+                    </li>
+                    <li>
+                      <strong>인앱 지도 &amp; 내비게이션 통합:</strong>
+                      카카오맵·카카오내비 연동을 통해 외국인 라이더의 국내 경로
+                      탐색 장벽 해소
+                    </li>
+                    <li>
+                      <strong>소셜 커뮤니티 기능 전반:</strong>
+                      피드(사진·글·해시태그), 그룹 생성, 라이딩 이벤트 호스팅 및
+                      참가자 관리, 실시간 그룹 채팅 지원
+                    </li>
+                    <li>
+                      <strong>라이브 운영 테스트베드:</strong> 공모전 종료
+                      이후에도 애착을 갖고 지속 운영하며 자율 AI 운영 파이프라인
+                      실험 진행 중
+                    </li>
+                  </ul>
+                  <div class="tag-row">
+                    <span class="tag">Jetpack Compose</span>
+                    <span class="tag">SwiftUI</span>
+                    <span class="tag">Go</span>
+                    <span class="tag">PostgreSQL</span>
+                    <span class="tag">Kakao Map/Navi</span>
+                    <span class="tag">Autonomous Ops</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="gallery-wrapper" data-gallery="kriders">
+                <div class="gallery-header">
+                  <div class="gallery-label">
+                    <span>App Showcase · 4 Views</span>
+                  </div>
+                </div>
+                <div class="gallery-strip">
+                  <figure
+                    class="shot-card print-pick"
+                    role="button"
+                    tabindex="0"
+                    data-lightbox-group="kriders"
+                    data-src="kriders/screenshot_1.PNG"
+                    data-caption="한국을 여행하는 라이더들의 소셜 피드 및 해시태그·번역 기능"
+                  >
+                    <img
+                      src="kriders/screenshot_1.PNG"
+                      alt="KRiders 라이더 소셜 피드"
+                    />
+                    <figcaption class="shot-caption">
+                      라이더 소셜 피드
+                    </figcaption>
+                  </figure>
+                  <figure
+                    class="shot-card print-pick"
+                    role="button"
+                    tabindex="0"
+                    data-lightbox-group="kriders"
+                    data-src="kriders/screenshot_2.PNG"
+                    data-caption="라이딩 그룹 생성·멤버 관리 및 실시간 그룹 채팅"
+                  >
+                    <img
+                      src="kriders/screenshot_2.PNG"
+                      alt="KRiders 그룹 및 채팅 화면"
+                    />
+                    <figcaption class="shot-caption">
+                      그룹 &amp; 실시간 채팅
+                    </figcaption>
+                  </figure>
+                  <figure
+                    class="shot-card print-pick"
+                    role="button"
+                    tabindex="0"
+                    data-lightbox-group="kriders"
+                    data-src="kriders/screenshot_3.PNG"
+                    data-caption="카카오맵·카카오내비 기반 인앱 경로 탐색 및 내비게이션"
+                  >
+                    <img
+                      src="kriders/screenshot_3.PNG"
+                      alt="KRiders 인앱 지도 및 내비게이션"
+                    />
+                    <figcaption class="shot-caption">
+                      인앱 지도 &amp; 내비게이션
+                    </figcaption>
+                  </figure>
+                  <figure
+                    class="shot-card print-pick"
+                    role="button"
+                    tabindex="0"
+                    data-lightbox-group="kriders"
+                    data-src="kriders/screenshot_4.PNG"
+                    data-caption="라이딩 이벤트 호스팅 상세 정보 및 참가자 관리 화면"
+                  >
+                    <img
+                      src="kriders/screenshot_4.PNG"
+                      alt="KRiders 라이딩 이벤트 상세 화면"
+                    />
+                    <figcaption class="shot-caption">
+                      이벤트 호스팅 &amp; 참가자 관리
+                    </figcaption>
+                  </figure>
+                </div>
+              </div>
+            </article><!-- ==============================================================
+               PROJECT 05: ICASSP 2027 Audio-Editing Challenge
+               ============================================================== -->
+            <article class="project-card" data-category="agent">
+              <div class="project-top">
+                <div class="project-identity">
+                  <div class="project-emblem" aria-hidden="true">
+                    <svg
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.8"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <path d="M2 12h2" />
+                      <path d="M6 8v8" />
+                      <path d="M10 4v16" />
+                      <path d="M14 7v10" />
+                      <path d="M18 9v6" />
+                      <path d="M22 12h-2" />
+                    </svg>
+                  </div>
+                  <div>
+                    <div class="project-title-row">
+                      <span class="project-index">05</span>
+                      <h3 class="project-name">
+                        ICASSP 2027 Audio-Editing Challenge
+                      </h3>
+                      <span class="tag tag-accent">AI Agent · 국제대회</span>
+                    </div>
+                    <div class="project-meta">
+                      <span class="mono">2026.09 – 2026.12</span>
+                      <span class="dot-sep">·</span>
+                      <span>박사 1학기 팀 프로젝트 (상하이교통대 주최)</span>
+                      <span class="dot-sep">·</span>
+                      <span class="mono">종합 13위</span>
+                    </div>
+                  </div>
+                </div>
+
+              </div>
+
+              <dl class="ref-links project-ref-links" aria-label="프로젝트 링크">
+                <div class="ref-link-row">
+                  <dt>대회 공식 페이지</dt>
+                  <dd>
+                    <a
+                      href="https://audio-editing-challenge.github.io/"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      >https://audio-editing-challenge.github.io/</a
+                    >
+                  </dd>
+                </div>
+              </dl>
+
+              <div class="project-body">
+                <div>
+                  <p class="project-lead">
+                    자연어 명령만으로 오디오를 분석·변형·합성하는 에이전틱
+                    오디오 편집 시스템을 설계해 국제 학술대회 챌린지에서 종합
+                    13위를 기록한 팀 프로젝트.
+                  </p>
+                  <p class="project-story">
+                    전통적 결정론적 소프트웨어와 확연히 대비되는
+                    <strong>에이전틱 시스템의 구조와 설계 원리</strong>를 체득한
+                    전환점이 된 프로젝트입니다. 주최 측이 제공한 베이스라인의
+                    실행 로그를 전수 분석해 성능 저하 원인을 규명하고,
+                    아키텍처를 점진적으로 고도화하며 도구 체계와 외부 SOTA
+                    모델을 체계적으로 통합했습니다.
+                  </p>
+                  <div class="project-callout">
+                    <strong>연구적 의미:</strong>
+                    종합 13위라는 결과 이상의 큰 수확은 “로그 분석 → 실패 유형
+                    분류 → 도구 세분화 및 파라미터 재설계”라는 에이전트 개선
+                    방법론을 몸으로 익힌 점이며, 이는 곧바로
+                    <strong>Figure Factory</strong>와
+                    <strong>KRiders 자율 운영 에이전트</strong> 기획으로
+                    이어졌습니다.
+                  </div>
+                </div>
+
+                <div class="project-highlights-box">
+                  <h4 class="highlights-heading">핵심 기여 및 아키텍처 개선</h4>
+                  <ul class="highlights-list">
+                    <li>
+                      <strong>로그 기반 실패 원인 규명:</strong> 베이스라인
+                      에이전트의 작업 로그를 정밀 분석해 추론 오류·도구
+                      오용·파라미터 누락 등 성능 저하 요인을 체계적으로 도출
+                    </li>
+                    <li>
+                      <strong>도구 세분화 &amp; 파라미터 설계:</strong> 복합적인
+                      자연어 편집 요구에 정확히 대응할 수 있도록 에이전트 도구
+                      인터페이스와 입력 스키마를 재설계
+                    </li>
+                    <li>
+                      <strong>다중 SOTA 모델 탐색·통합:</strong> 신규 사운드
+                      생성용 Text-to-Audio 모델(<strong>TangoFlux</strong>),
+                      레퍼런스 기반 음성 변조용 <strong>Seed-VC</strong> 등 작업
+                      특화 모델을 도구로 통합
+                    </li>
+                  </ul>
+                  <div class="tag-row">
+                    <span class="tag tag-accent">Audio Editing Agent</span>
+                    <span class="tag">Log Failure Analysis</span>
+                    <span class="tag">Tool Schema Design</span>
+                    <span class="tag">TangoFlux</span>
+                    <span class="tag">Seed-VC</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Bespoke Editorial Architecture Diagram -->
+              <div class="diagram-frame">
+                <div class="gallery-header">
+                  <div class="gallery-label">
+                    <span
+                      >Baseline Refinement &amp; Tool Routing Architecture</span
+                    >
+                  </div>
+                </div>
+                <div class="diagram-canvas">
+                  <svg
+                    viewBox="0 0 880 286"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                    role="img"
+                    aria-label="ICASSP 2027 오디오 편집 에이전트 아키텍처"
+                  >
+                    <defs>
+                      <marker
+                        id="arrowBlue2"
+                        viewBox="0 0 10 10"
+                        refX="8"
+                        refY="5"
+                        markerWidth="6"
+                        markerHeight="6"
+                        orient="auto-start-reverse"
+                      >
+                        <path d="M 0 1 L 10 5 L 0 9 z" fill="#1d4ed8" />
+                      </marker>
+                    </defs>
+
+                    <!-- Top Row: INPUT -->
+                    <rect
+                      x="12"
+                      y="24"
+                      width="144"
+                      height="128"
+                      rx="12"
+                      fill="#ffffff"
+                      stroke="#e6e5e0"
+                      stroke-width="1.5"
+                    />
+                    <text
+                      x="26"
+                      y="48"
+                      fill="#1d4ed8"
+                      font-family="JetBrains Mono, monospace"
+                      font-size="10.5"
+                      font-weight="700"
+                    >
+                      INPUT
+                    </text>
+                    <text
+                      x="26"
+                      y="72"
+                      fill="#141413"
+                      font-family="Pretendard, sans-serif"
+                      font-size="13.5"
+                      font-weight="700"
+                    >
+                      오디오 + 지시문
+                    </text>
+                    <text
+                      x="26"
+                      y="96"
+                      fill="#4a4a46"
+                      font-family="Pretendard, sans-serif"
+                      font-size="11"
+                    >
+                      원본 오디오 파일과
+                    </text>
+                    <text
+                      x="26"
+                      y="114"
+                      fill="#4a4a46"
+                      font-family="Pretendard, sans-serif"
+                      font-size="11"
+                    >
+                      자연어 편집 요청 입력
+                    </text>
+
+                    <line
+                      x1="156"
+                      y1="88"
+                      x2="180"
+                      y2="88"
+                      stroke="#1d4ed8"
+                      stroke-width="1.6"
+                      marker-end="url(#arrowBlue2)"
+                    />
+
+                    <!-- Top Row: AGENTIC LOOP -->
+                    <rect
+                      x="188"
+                      y="14"
+                      width="290"
+                      height="148"
+                      rx="12"
+                      fill="#eff6ff"
+                      stroke="#bfdbfe"
+                      stroke-width="1.5"
+                    />
+                    <text
+                      x="204"
+                      y="38"
+                      fill="#1d4ed8"
+                      font-family="JetBrains Mono, monospace"
+                      font-size="10.5"
+                      font-weight="700"
+                    >
+                      AGENTIC LOOP
+                    </text>
+                    <text
+                      x="204"
+                      y="61"
+                      fill="#141413"
+                      font-family="Pretendard, sans-serif"
+                      font-size="13.5"
+                      font-weight="700"
+                    >
+                      고도화된 편집 에이전트
+                    </text>
+                    <text
+                      x="204"
+                      y="83"
+                      fill="#4a4a46"
+                      font-family="Pretendard, sans-serif"
+                      font-size="11"
+                    >
+                      • 베이스라인 로그 분석 기반 설계 개선
+                    </text>
+                    <text
+                      x="204"
+                      y="101"
+                      fill="#4a4a46"
+                      font-family="Pretendard, sans-serif"
+                      font-size="11"
+                    >
+                      • 세분화된 도구 &amp; 파라미터 스키마
+                    </text>
+                    <text
+                      x="204"
+                      y="119"
+                      fill="#4a4a46"
+                      font-family="Pretendard, sans-serif"
+                      font-size="11"
+                    >
+                      • 복합 편집 태스크 반복 실행 · 검증
+                    </text>
+                    <rect
+                      x="204"
+                      y="133"
+                      width="174"
+                      height="18"
+                      rx="4"
+                      fill="#ffffff"
+                      stroke="#bfdbfe"
+                    />
+                    <text
+                      x="212"
+                      y="145"
+                      fill="#1d4ed8"
+                      font-family="JetBrains Mono, monospace"
+                      font-size="9.2"
+                    >
+                      Iterative Log-Driven Loop
+                    </text>
+
+                    <line
+                      x1="478"
+                      y1="88"
+                      x2="504"
+                      y2="88"
+                      stroke="#1d4ed8"
+                      stroke-width="1.6"
+                      marker-end="url(#arrowBlue2)"
+                    />
+
+                    <!-- Top Row: CANDIDATE SELECTOR -->
+                    <rect
+                      x="512"
+                      y="24"
+                      width="196"
+                      height="128"
+                      rx="12"
+                      fill="#f0fdfa"
+                      stroke="#99f6e4"
+                      stroke-width="1.5"
+                    />
+                    <text
+                      x="526"
+                      y="48"
+                      fill="#0f766e"
+                      font-family="JetBrains Mono, monospace"
+                      font-size="10.5"
+                      font-weight="700"
+                    >
+                      CANDIDATE SELECTOR
+                    </text>
+                    <text
+                      x="526"
+                      y="72"
+                      fill="#141413"
+                      font-family="Pretendard, sans-serif"
+                      font-size="13.5"
+                      font-weight="700"
+                    >
+                      최종 후보 선별
+                    </text>
+                    <text
+                      x="526"
+                      y="96"
+                      fill="#4a4a46"
+                      font-family="Pretendard, sans-serif"
+                      font-size="11"
+                    >
+                      • 다중 후보 편집 결과 평가
+                    </text>
+                    <text
+                      x="526"
+                      y="114"
+                      fill="#4a4a46"
+                      font-family="Pretendard, sans-serif"
+                      font-size="11"
+                    >
+                      • 지시문 적합도·품질 기준
+                    </text>
+                    <text
+                      x="526"
+                      y="132"
+                      fill="#4a4a46"
+                      font-family="Pretendard, sans-serif"
+                      font-size="11"
+                    >
+                      최적 결과물 선택
+                    </text>
+
+                    <line
+                      x1="708"
+                      y1="88"
+                      x2="734"
+                      y2="88"
+                      stroke="#1d4ed8"
+                      stroke-width="1.6"
+                      marker-end="url(#arrowBlue2)"
+                    />
+
+                    <!-- Top Row: RESULT -->
+                    <rect
+                      x="742"
+                      y="34"
+                      width="126"
+                      height="108"
+                      rx="12"
+                      fill="#141413"
+                    />
+                    <text
+                      x="758"
+                      y="62"
+                      fill="#93c5fd"
+                      font-family="JetBrains Mono, monospace"
+                      font-size="10"
+                      font-weight="700"
+                    >
+                      RESULT
+                    </text>
+                    <text
+                      x="758"
+                      y="88"
+                      fill="#ffffff"
+                      font-family="Pretendard, sans-serif"
+                      font-size="13.5"
+                      font-weight="700"
+                    >
+                      편집 오디오
+                    </text>
+                    <text
+                      x="758"
+                      y="114"
+                      fill="#d4d3cc"
+                      font-family="JetBrains Mono, monospace"
+                      font-size="11"
+                    >
+                      Rank #13
+                    </text>
+
+                    <!-- Bidirectional Link: AGENTIC LOOP <-> TOOL LAYER -->
+                    <line
+                      x1="308"
+                      y1="162"
+                      x2="308"
+                      y2="190"
+                      stroke="#1d4ed8"
+                      stroke-width="1.5"
+                      marker-end="url(#arrowBlue2)"
+                    />
+                    <text
+                      x="244"
+                      y="180"
+                      fill="#1d4ed8"
+                      font-family="JetBrains Mono, monospace"
+                      font-size="9.5"
+                      font-weight="600"
+                    >
+                      Tool Call
+                    </text>
+
+                    <line
+                      x1="358"
+                      y1="196"
+                      x2="358"
+                      y2="168"
+                      stroke="#1d4ed8"
+                      stroke-width="1.5"
+                      marker-end="url(#arrowBlue2)"
+                    />
+                    <text
+                      x="368"
+                      y="180"
+                      fill="#1d4ed8"
+                      font-family="JetBrains Mono, monospace"
+                      font-size="9.5"
+                      font-weight="600"
+                    >
+                      Feedback
+                    </text>
+
+                    <!-- Bottom Row: TOOL LAYER Container -->
+                    <rect
+                      x="12"
+                      y="196"
+                      width="856"
+                      height="82"
+                      rx="12"
+                      fill="#f8fafc"
+                      stroke="#cbd5e1"
+                      stroke-width="1.3"
+                      stroke-dasharray="4 3"
+                    />
+                    <text
+                      x="26"
+                      y="213"
+                      fill="#475569"
+                      font-family="JetBrains Mono, monospace"
+                      font-size="9.5"
+                      font-weight="700"
+                    >
+                      TOOL LAYER
+                    </text>
+
+                    <!-- Tool 1: DSP -->
+                    <rect
+                      x="24"
+                      y="221"
+                      width="192"
+                      height="47"
+                      rx="8"
+                      fill="#ffffff"
+                      stroke="#e6e5e0"
+                      stroke-width="1.3"
+                    />
+                    <text
+                      x="36"
+                      y="240"
+                      fill="#141413"
+                      font-family="Pretendard, sans-serif"
+                      font-size="11.5"
+                      font-weight="700"
+                    >
+                      DSP 도구
+                    </text>
+                    <text
+                      x="36"
+                      y="257"
+                      fill="#4a4a46"
+                      font-family="Pretendard, sans-serif"
+                      font-size="10"
+                    >
+                      신호 처리 · 합성 · 구간 편집
+                    </text>
+
+                    <!-- Tool 2: Generative Editing -->
+                    <rect
+                      x="228"
+                      y="221"
+                      width="206"
+                      height="47"
+                      rx="8"
+                      fill="#ffffff"
+                      stroke="#e6e5e0"
+                      stroke-width="1.3"
+                    />
+                    <text
+                      x="240"
+                      y="240"
+                      fill="#141413"
+                      font-family="Pretendard, sans-serif"
+                      font-size="11.5"
+                      font-weight="700"
+                    >
+                      생성형 편집 도구
+                    </text>
+                    <text
+                      x="240"
+                      y="257"
+                      fill="#4a4a46"
+                      font-family="JetBrains Mono, monospace"
+                      font-size="9.6"
+                    >
+                      AuK · TangoFlux · Seed-VC
+                    </text>
+
+                    <!-- Tool 3: Generative Separation -->
+                    <rect
+                      x="446"
+                      y="221"
+                      width="166"
+                      height="47"
+                      rx="8"
+                      fill="#ffffff"
+                      stroke="#e6e5e0"
+                      stroke-width="1.3"
+                    />
+                    <text
+                      x="458"
+                      y="240"
+                      fill="#141413"
+                      font-family="Pretendard, sans-serif"
+                      font-size="11.5"
+                      font-weight="700"
+                    >
+                      생성형 분리 도구
+                    </text>
+                    <text
+                      x="458"
+                      y="257"
+                      fill="#4a4a46"
+                      font-family="JetBrains Mono, monospace"
+                      font-size="9.8"
+                    >
+                      SAM-Audio
+                    </text>
+
+                    <!-- Tool 4: Read-Only Analysis -->
+                    <rect
+                      x="624"
+                      y="221"
+                      width="232"
+                      height="47"
+                      rx="8"
+                      fill="#ffffff"
+                      stroke="#e6e5e0"
+                      stroke-width="1.3"
+                    />
+                    <text
+                      x="636"
+                      y="240"
+                      fill="#141413"
+                      font-family="Pretendard, sans-serif"
+                      font-size="11.5"
+                      font-weight="700"
+                    >
+                      읽기 전용 도구
+                    </text>
+                    <text
+                      x="636"
+                      y="257"
+                      fill="#4a4a46"
+                      font-family="JetBrains Mono, monospace"
+                      font-size="9.4"
+                    >
+                      librosa · CLAP · pyannote · whisper
+                    </text>
+                  </svg>
+                </div>
+              </div>
+
+              <div class="gallery-wrapper" data-gallery="audio-editor">
+                <div class="gallery-header">
+                  <div class="gallery-label">
+                    <span>Challenge Showcase · 2 Views</span>
+                  </div>
+                </div>
+                <div class="gallery-strip gallery-landscape">
+                  <figure
+                    class="shot-card wide-banner print-pick"
+                    role="button"
+                    tabindex="0"
+                    data-lightbox-group="audio-editor"
+                    data-src="audio_editor/challenge_logo.png"
+                    data-caption="MMAE · ICASSP 2027 Audio Editing Challenge 공식 로고"
+                  >
+                    <img
+                      src="audio_editor/challenge_logo.png"
+                      alt="ICASSP 2027 Audio Editing Challenge 공식 로고"
+                    />
+                    <figcaption class="shot-caption">
+                      ICASSP 2027 공식 로고
+                    </figcaption>
+                  </figure>
+                  <figure
+                    class="shot-card wide-shot print-pick"
+                    role="button"
+                    tabindex="0"
+                    data-lightbox-group="audio-editor"
+                    data-src="audio_editor/leaderboard.png"
+                    data-caption="ICASSP 2027 Audio Editing Challenge 최종 리더보드 — Sogang Audio Editors 종합 13위 (Exact Match 0.1460 · Instruction Following 0.5470 · Consistency 0.8755)"
+                  >
+                    <img
+                      src="audio_editor/leaderboard.png"
+                      alt="ICASSP 2027 Audio Editing Challenge 리더보드 (13위 Sogang Audio Editors)"
+                    />
+                    <figcaption class="shot-caption">
+                      최종 리더보드 · 종합 13위 (Sogang Audio Editors)
+                    </figcaption>
+                  </figure>
+                </div>
+              </div>
+            </article><!-- ==============================================================
+               PROJECT 06: Figure Factory
+               ============================================================== -->
+            <article class="project-card" data-category="agent">
+              <div class="project-top">
+                <div class="project-identity">
+                  <img
+                    class="project-icon"
+                    src="figure_factory/logo.png"
+                    alt="Figure Factory 로고"
+                  />
+                  <div>
+                    <div class="project-title-row">
+                      <span class="project-index">06</span>
+                      <h3 class="project-name">Figure Factory</h3>
+                      <span class="tag tag-accent">AI Agent · 생성형 AI</span>
+                    </div>
+                    <div class="project-meta">
+                      <span class="mono">2026.11 – 현재</span>
+                      <span class="dot-sep">·</span>
+                      <span>개인 프로젝트</span>
+                      <span class="dot-sep">·</span>
+                      <span class="mono"
+                        >Agentic Image Generation · Local 16GB VRAM</span
+                      >
+                    </div>
+                  </div>
+                </div>
+
+              </div>
+
+              <dl class="ref-links project-ref-links" aria-label="프로젝트 링크">
+                <div class="ref-link-row">
+                  <dt>GitHub</dt>
+                  <dd>
+                    <a
+                      href="https://github.com/GrandNewStart/figure_factory"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      >https://github.com/GrandNewStart/figure_factory</a
+                    >
+                  </dd>
+                </div>
+              </dl>
+
+              <div class="project-body">
+                <div>
+                  <p class="project-lead">
+                    오픈소스 이미지 모델의 ‘무기억성(Statelessness)’ 한계를
+                    에이전틱 워크플로로 극복하여, 로컬 16GB VRAM 환경에서 캐릭터
+                    일관성을 유지하며 다양한 포즈를 생성하는 이미지 에이전트.
+                  </p>
+                  <p class="project-story">
+                    ICASSP 오디오 편집 에이전트 경험에 자극받아 시작한 개인
+                    연구·개발 프로젝트입니다. 최신 오픈소스 이미지 모델은 단일
+                    프롬프트 품질은 뛰어나지만 기억 능력이 없어, 동일 캐릭터의
+                    일관된 정체성을 지키며 여러 포즈를 생성하기 어렵습니다.
+                    Figure Factory는 어떤 모델과 프롬프트를 조합하더라도 한 번
+                    정의된 캐릭터 특성을 보존하는 에이전틱 생성 파이프라인을
+                    구현합니다.
+                  </p>
+                  <div class="project-callout">
+                    <strong>로드맵 · 웹툰 생성 에이전트:</strong>
+                    제한된 로컬 GPU(16GB VRAM) 환경에서의 안정적 메모리
+                    오케스트레이션 노하우를 축적하고 있으며, 추후 장면 연출·컷
+                    구성까지 확장해
+                    <strong>웹툰을 생성할 수 있는 에이전틱 툴</strong>로
+                    고도화할 계획입니다.
+                  </div>
+                </div>
+
+                <div class="project-highlights-box">
+                  <h4 class="highlights-heading">핵심 설계 및 도전 과제</h4>
+                  <ul class="highlights-list">
+                    <li>
+                      <strong>캐릭터 정체성 보존 워크플로:</strong> 모델 자체의
+                      기억 부재를 보완해 캐릭터의 외형·특성을 지속 참조하는 상태
+                      유지형 에이전트 파이프라인 구성
+                    </li>
+                    <li>
+                      <strong>캐릭터·포즈 라이브러리 조합:</strong> 자연어로
+                      캐릭터 정체성을 정의하고 자연어 및 3D 모델링 조작으로
+                      커스터마이징한 포즈를 라이브러리에 저장·조합해, 모델과
+                      프롬프트가 바뀌어도 일관된 캐릭터 이미지를 생성
+                    </li>
+                    <li>
+                      <strong>16GB 로컬 VRAM 최적화:</strong> 고가 클라우드
+                      GPU에 의존하지 않고 16GB VRAM 단일 로컬 환경에서 안정
+                      구동되도록 모델 적재·해제 및 메모리 관리 설계
+                    </li>
+                  </ul>
+                  <div class="tag-row">
+                    <span class="tag tag-accent">Character Consistency</span>
+                    <span class="tag">Agentic Workflow</span>
+                    <span class="tag">Open-Source Diffusion</span>
+                    <span class="tag">16GB VRAM Optimization</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Bespoke Editorial Architecture Diagram -->
+              <div class="diagram-frame">
+                <div class="gallery-header">
+                  <div class="gallery-label">
+                    <span>Agentic Architecture Overview</span>
+                  </div>
+                </div>
+                <div class="diagram-canvas">
+                  <svg
+                    viewBox="0 0 880 185"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                    role="img"
+                    aria-label="Figure Factory 캐릭터 일관성 이미지 생성 에이전트 파이프라인"
+                  >
+                    <defs>
+                      <marker
+                        id="arrowBlue1"
+                        viewBox="0 0 10 10"
+                        refX="8"
+                        refY="5"
+                        markerWidth="6"
+                        markerHeight="6"
+                        orient="auto-start-reverse"
+                      >
+                        <path d="M 0 1 L 10 5 L 0 9 z" fill="#1d4ed8" />
+                      </marker>
+                    </defs>
+                    <!-- Step 1 -->
+                    <rect
+                      x="10"
+                      y="18"
+                      width="194"
+                      height="144"
+                      rx="12"
+                      fill="#ffffff"
+                      stroke="#e6e5e0"
+                      stroke-width="1.5"
+                    />
+                    <text
+                      x="24"
+                      y="44"
+                      fill="#1d4ed8"
+                      font-family="JetBrains Mono, monospace"
+                      font-size="10.5"
+                      font-weight="700"
+                    >
+                      01 · INPUT
+                    </text>
+                    <text
+                      x="24"
+                      y="68"
+                      fill="#141413"
+                      font-family="Pretendard, sans-serif"
+                      font-size="13.5"
+                      font-weight="700"
+                    >
+                      캐릭터 &amp; 포즈 생성
+                    </text>
+                    <text
+                      x="24"
+                      y="90"
+                      fill="#4a4a46"
+                      font-family="Pretendard, sans-serif"
+                      font-size="11"
+                    >
+                      • 자연어 기반 캐릭터 정체성
+                    </text>
+                    <text
+                      x="24"
+                      y="109"
+                      fill="#4a4a46"
+                      font-family="Pretendard, sans-serif"
+                      font-size="11"
+                    >
+                      • 자연어·3D 모델링 포즈 편집
+                    </text>
+                    <text
+                      x="24"
+                      y="128"
+                      fill="#4a4a46"
+                      font-family="Pretendard, sans-serif"
+                      font-size="11"
+                    >
+                      • 에셋 라이브러리 저장
+                    </text>
+                    <rect
+                      x="24"
+                      y="139"
+                      width="148"
+                      height="16"
+                      rx="4"
+                      fill="#f4f4f1"
+                    />
+                    <text
+                      x="30"
+                      y="150"
+                      fill="#75756f"
+                      font-family="JetBrains Mono, monospace"
+                      font-size="9.2"
+                    >
+                      Prompt + 3D Pose Editor
+                    </text>
+
+                    <line
+                      x1="204"
+                      y1="90"
+                      x2="228"
+                      y2="90"
+                      stroke="#1d4ed8"
+                      stroke-width="1.6"
+                      marker-end="url(#arrowBlue1)"
+                    />
+
+                    <!-- Step 2 -->
+                    <rect
+                      x="236"
+                      y="26"
+                      width="212"
+                      height="128"
+                      rx="12"
+                      fill="#eff6ff"
+                      stroke="#bfdbfe"
+                      stroke-width="1.5"
+                    />
+                    <text
+                      x="250"
+                      y="52"
+                      fill="#1d4ed8"
+                      font-family="JetBrains Mono, monospace"
+                      font-size="10.5"
+                      font-weight="700"
+                    >
+                      02 · AGENTIC WORKFLOW
+                    </text>
+                    <text
+                      x="250"
+                      y="76"
+                      fill="#141413"
+                      font-family="Pretendard, sans-serif"
+                      font-size="13.5"
+                      font-weight="700"
+                    >
+                      캐릭터 정체성 보존 루프
+                    </text>
+                    <text
+                      x="250"
+                      y="98"
+                      fill="#4a4a46"
+                      font-family="Pretendard, sans-serif"
+                      font-size="11"
+                    >
+                      • 캐릭터 정체성 고정
+                    </text>
+                    <text
+                      x="250"
+                      y="116"
+                      fill="#4a4a46"
+                      font-family="Pretendard, sans-serif"
+                      font-size="11"
+                    >
+                      • 인페인팅 국소 수정
+                    </text>
+                    <text
+                      x="250"
+                      y="134"
+                      fill="#4a4a46"
+                      font-family="Pretendard, sans-serif"
+                      font-size="11"
+                    >
+                      • HITL 기반 수정 루프
+                    </text>
+
+                    <line
+                      x1="448"
+                      y1="90"
+                      x2="472"
+                      y2="90"
+                      stroke="#1d4ed8"
+                      stroke-width="1.6"
+                      marker-end="url(#arrowBlue1)"
+                    />
+
+                    <!-- Step 3 -->
+                    <rect
+                      x="480"
+                      y="26"
+                      width="166"
+                      height="128"
+                      rx="12"
+                      fill="#ffffff"
+                      stroke="#e6e5e0"
+                      stroke-width="1.5"
+                    />
+                    <text
+                      x="494"
+                      y="52"
+                      fill="#0f766e"
+                      font-family="JetBrains Mono, monospace"
+                      font-size="10.5"
+                      font-weight="700"
+                    >
+                      03 · LOCAL RUNTIME
+                    </text>
+                    <text
+                      x="494"
+                      y="76"
+                      fill="#141413"
+                      font-family="Pretendard, sans-serif"
+                      font-size="13.5"
+                      font-weight="700"
+                    >
+                      16GB VRAM 관리
+                    </text>
+                    <text
+                      x="494"
+                      y="98"
+                      fill="#4a4a46"
+                      font-family="Pretendard, sans-serif"
+                      font-size="11"
+                    >
+                      오픈소스 이미지 모델
+                    </text>
+                    <text
+                      x="494"
+                      y="115"
+                      fill="#4a4a46"
+                      font-family="Pretendard, sans-serif"
+                      font-size="11"
+                    >
+                      안정적 로컬 메모리 운용
+                    </text>
+                    <rect
+                      x="494"
+                      y="128"
+                      width="138"
+                      height="16"
+                      rx="4"
+                      fill="#f0fdfa"
+                      stroke="#99f6e4"
+                    />
+                    <text
+                      x="501"
+                      y="139"
+                      fill="#0f766e"
+                      font-family="JetBrains Mono, monospace"
+                      font-size="9.2"
+                    >
+                      Single 16GB Local GPU
+                    </text>
+
+                    <line
+                      x1="646"
+                      y1="90"
+                      x2="670"
+                      y2="90"
+                      stroke="#1d4ed8"
+                      stroke-width="1.6"
+                      marker-end="url(#arrowBlue1)"
+                    />
+
+                    <!-- Step 4 -->
+                    <rect
+                      x="678"
+                      y="26"
+                      width="192"
+                      height="128"
+                      rx="12"
+                      fill="#ffffff"
+                      stroke="#141413"
+                      stroke-width="1.5"
+                      stroke-dasharray="4 3"
+                    />
+                    <text
+                      x="692"
+                      y="52"
+                      fill="#75756f"
+                      font-family="JetBrains Mono, monospace"
+                      font-size="10.5"
+                      font-weight="700"
+                    >
+                      04 · OUTPUT
+                    </text>
+                    <text
+                      x="692"
+                      y="76"
+                      fill="#141413"
+                      font-family="Pretendard, sans-serif"
+                      font-size="13.5"
+                      font-weight="700"
+                    >
+                      일관된 캐릭터 이미지
+                    </text>
+                    <text
+                      x="692"
+                      y="98"
+                      fill="#4a4a46"
+                      font-family="Pretendard, sans-serif"
+                      font-size="11"
+                    >
+                      라이브러리의 캐릭터 정체성과
+                    </text>
+                    <text
+                      x="692"
+                      y="116"
+                      fill="#4a4a46"
+                      font-family="Pretendard, sans-serif"
+                      font-size="11"
+                    >
+                      저장된 포즈를 조합하여
+                    </text>
+                    <text
+                      x="692"
+                      y="134"
+                      fill="#4a4a46"
+                      font-family="Pretendard, sans-serif"
+                      font-size="11"
+                    >
+                      일관된 캐릭터 이미지 생성
+                    </text>
+                  </svg>
+                </div>
+              </div>
+
+              <div class="gallery-wrapper" data-gallery="figure-factory">
+                <div class="gallery-header">
+                  <div class="gallery-label">
+                    <span>Generation Showcase · 4 Views</span>
+                  </div>
+                </div>
+                <div class="gallery-strip gallery-quad">
+                  <figure
+                    class="shot-card print-pick"
+                    role="button"
+                    tabindex="0"
+                    data-lightbox-group="figure-factory"
+                    data-src="figure_factory/screenshot_1.png"
+                    data-caption="01 · 레퍼런스 시드 (의상 및 스튜디오 구도 기준)"
+                  >
+                    <img
+                      src="figure_factory/screenshot_1.png"
+                      alt="Figure Factory 레퍼런스 시드 이미지"
+                    />
+                    <figcaption class="shot-caption">
+                      01 · 레퍼런스 시드
+                    </figcaption>
+                  </figure>
+                  <figure
+                    class="shot-card print-pick"
+                    role="button"
+                    tabindex="0"
+                    data-lightbox-group="figure-factory"
+                    data-src="figure_factory/screenshot_2.png"
+                    data-caption="02 · 동일 의상과 구도를 유지하며 정의한 타깃 캐릭터 정체성"
+                  >
+                    <img
+                      src="figure_factory/screenshot_2.png"
+                      alt="Figure Factory 캐릭터 정체성 정의 이미지"
+                    />
+                    <figcaption class="shot-caption">
+                      02 · 캐릭터 정체성 정의
+                    </figcaption>
+                  </figure>
+                  <figure
+                    class="shot-card print-pick"
+                    role="button"
+                    tabindex="0"
+                    data-lightbox-group="figure-factory"
+                    data-src="figure_factory/screenshot_3.png"
+                    data-caption="03 · 3D 마네킹 및 전신·손·얼굴 키포인트 스켈레톤 포즈 제어"
+                  >
+                    <img
+                      src="figure_factory/screenshot_3.png"
+                      alt="Figure Factory 포즈 스켈레톤 제어"
+                    />
+                    <figcaption class="shot-caption">
+                      03 · 포즈 스켈레톤 제어
+                    </figcaption>
+                  </figure>
+                  <figure
+                    class="shot-card print-pick"
+                    role="button"
+                    tabindex="0"
+                    data-lightbox-group="figure-factory"
+                    data-src="figure_factory/screenshot_4.png"
+                    data-caption="04 · 캐릭터 정체성과 의상을 보존하며 새로운 포즈로 생성한 최종 결과물"
+                  >
+                    <img
+                      src="figure_factory/screenshot_4.png"
+                      alt="Figure Factory 일관성 유지 포즈 생성 결과"
+                    />
+                    <figcaption class="shot-caption">
+                      04 · 일관성 유지 포즈 생성
+                    </figcaption>
+                  </figure>
+                </div>
+              </div>
             </article>
           </div>
         </div>
@@ -2326,77 +2433,22 @@
        ====================================================================== -->
     <footer class="site-footer">
       <div class="container footer-inner">
-        <div>
-          <div class="footer-brand">황보진우</div>
-          <p class="footer-note">
-            브라우저 인쇄(⌘P / Ctrl+P)로 A4 PDF로 저장할 수 있습니다.
-          </p>
-        </div>
+        <div class="footer-brand">황보진우</div>
         <div class="footer-links">
-          <a class="btn btn-sm" href="mailto:hbjw123@gmail.com"
+          <a class="inline-link mono" href="mailto:hbjw123@gmail.com"
             >hbjw123@gmail.com</a
           >
+          <span class="dot-sep" aria-hidden="true">·</span>
           <a
-            class="btn btn-sm"
+            class="inline-link mono"
             href="https://github.com/GrandNewStart"
             target="_blank"
             rel="noopener noreferrer"
-            >GitHub ↗</a
+            >https://github.com/GrandNewStart</a
           >
-          <button
-            class="btn btn-primary btn-sm print-hide"
-            type="button"
-            id="footerPrintBtn"
-          >
-            PDF로 저장하기
-          </button>
         </div>
       </div>
     </footer>
-
-    <!-- ======================================================================
-       Fullscreen Screenshot Lightbox
-       ====================================================================== -->
-    <div
-      class="lightbox"
-      id="lightbox"
-      role="dialog"
-      aria-modal="true"
-      aria-label="스크린샷 확대 보기"
-    >
-      <button
-        class="lightbox-btn lightbox-close"
-        type="button"
-        id="lightboxClose"
-        aria-label="닫기"
-      >
-        ✕
-      </button>
-      <button
-        class="lightbox-btn lightbox-prev"
-        type="button"
-        id="lightboxPrev"
-        aria-label="이전 이미지"
-      >
-        ‹
-      </button>
-      <button
-        class="lightbox-btn lightbox-next"
-        type="button"
-        id="lightboxNext"
-        aria-label="다음 이미지"
-      >
-        ›
-      </button>
-
-      <div class="lightbox-stage">
-        <div class="lightbox-media" id="lightboxMedia"></div>
-        <div class="lightbox-bar">
-          <span id="lightboxCaption"></span>
-          <span class="lightbox-counter" id="lightboxCounter"></span>
-        </div>
-      </div>
-    </div>
 
     <script defer src="app.js"></script>
   </body>

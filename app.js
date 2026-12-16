@@ -136,6 +136,7 @@
   }
 
   function openLightbox(group, clickedEl) {
+    if (!lightbox) return;
     activeItems = Array.from(
       document.querySelectorAll(`.shot-card[data-lightbox-group="${group}"]`)
     );
