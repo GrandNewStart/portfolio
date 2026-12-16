@@ -925,6 +925,14 @@ button {
   border-radius: 99px;
 }
 
+.gallery-strip:not(.gallery-landscape) > .shot-card:first-child {
+  margin-left: auto;
+}
+
+.gallery-strip:not(.gallery-landscape) > .shot-card:last-child {
+  margin-right: auto;
+}
+
 .shot-card {
   margin: 0;
   cursor: pointer;
@@ -951,6 +959,10 @@ button {
   height: 340px;
   width: auto;
   object-fit: cover;
+}
+
+.gallery-strip.gallery-quad .shot-card img {
+  height: 290px;
 }
 
 /* Seamless Panoramic Pair for Project Vault 01 + 02 */
@@ -1010,6 +1022,44 @@ button {
   min-width: 640px;
   height: auto;
   display: block;
+}
+
+.diagram-frame + .gallery-wrapper {
+  margin-top: 24px;
+}
+
+/* Landscape / Wide Media Showcase (Challenge Logo & Leaderboard) */
+.gallery-strip.gallery-landscape {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 14px;
+  overflow-x: visible;
+  scroll-snap-type: none;
+  padding-bottom: 0;
+}
+
+.gallery-strip.gallery-landscape .shot-card {
+  width: 100%;
+}
+
+.gallery-strip.gallery-landscape .shot-card.wide-banner {
+  align-items: center;
+  justify-content: center;
+  padding: 20px 28px;
+}
+
+.gallery-strip.gallery-landscape .shot-card.wide-banner img {
+  width: auto;
+  max-width: 100%;
+  height: auto;
+  max-height: 150px;
+  object-fit: contain;
+}
+
+.gallery-strip.gallery-landscape .shot-card.wide-shot img {
+  width: 100%;
+  height: auto;
+  object-fit: contain;
 }
 
 /* ==========================================================================
@@ -1531,8 +1581,22 @@ button {
   }
 
   .shot-card img,
-  .shot-card.panoramic img {
+  .shot-card.panoramic img,
+  .gallery-strip.gallery-quad .shot-card img {
     height: 270px;
+  }
+
+  .gallery-strip.gallery-landscape .shot-card.wide-banner {
+    padding: 14px 16px;
+  }
+
+  .gallery-strip.gallery-landscape .shot-card.wide-banner img {
+    height: auto;
+    max-height: 100px;
+  }
+
+  .gallery-strip.gallery-landscape .shot-card.wide-shot img {
+    height: auto;
   }
 
   .lightbox-prev {
@@ -1718,11 +1782,21 @@ button {
   }
 
   .section {
-    padding: 18px 0;
+    padding: 0 0 18px;
+  }
+
+  /* Page 2: Experience fits on Page 2, Projects start cleanly on Page 3 */
+  #experience {
+    border-bottom: none;
+    padding-bottom: 0;
+    break-after: page;
+    page-break-after: always;
   }
 
   .section-header {
     margin-bottom: 12px;
+    break-after: avoid;
+    page-break-after: avoid;
   }
 
   .section-title {
@@ -1818,6 +1892,7 @@ button {
   .gallery-strip {
     display: grid !important;
     grid-template-columns: repeat(4, 124px);
+    justify-content: center;
     gap: 10px;
     overflow: visible !important;
     scroll-snap-type: none !important;
@@ -1833,7 +1908,7 @@ button {
     display: block !important;
     width: 124px;
     height: auto !important;
-    margin: 0;
+    margin: 0 !important;
     padding: 0;
     border: 1px solid var(--border);
     border-radius: 10px;
@@ -1849,6 +1924,31 @@ button {
     width: 100% !important;
     height: auto !important;
     object-fit: contain;
+  }
+
+  .diagram-frame + .gallery-wrapper {
+    margin-top: 12px;
+  }
+
+  .gallery-strip.gallery-landscape {
+    grid-template-columns: 1fr 1.85fr;
+    align-items: stretch;
+    gap: 10px;
+  }
+
+  .gallery-strip.gallery-landscape .shot-card.print-pick {
+    width: 100%;
+  }
+
+  .gallery-strip.gallery-landscape .shot-card.wide-banner.print-pick {
+    display: flex !important;
+    align-items: center;
+    justify-content: center;
+    padding: 12px 14px;
+  }
+
+  .gallery-strip.gallery-landscape .shot-card.wide-banner.print-pick img {
+    max-height: none;
   }
 
   .shot-caption {
